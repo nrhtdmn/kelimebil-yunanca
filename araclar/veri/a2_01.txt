@@ -1,0 +1,240 @@
+## Sağlık 2
+η ασθένεια | i asthénia | hastalık | i. | Η ασθένεια δεν είναι σοβαρή. | Hastalık ciddi değil. | |
+το κρυολόγημα | to kriolóyima | soğuk algınlığı | i. | Το κρυολόγημα κρατάει μια εβδομάδα. | Soğuk algınlığı bir hafta sürer. | |
+ο βήχας | o víhas | öksürük | i. | Ο βήχας δεν σταματάει. | Öksürük durmuyor. | |
+ο πονοκέφαλος | o ponokéfalos | baş ağrısı | i. | Ο πονοκέφαλος περνάει με ένα χάπι. | Baş ağrısı bir hapla geçer. | |
+η συνταγή | i sindayí | reçete, tarif | i. | Η συνταγή είναι από τον γιατρό. | Reçete doktordan. | |
+το χάπι | to hápi | hap | i. | Παίρνω το χάπι μετά το φαγητό. | Hapı yemekten sonra alıyorum. | |
+η ένεση | i énesi | iğne (enjeksiyon) | i. | Η ένεση πονάει λίγο. | İğne biraz acıtıyor. | |
+ο ασθενής | o asthenís | hasta (kişi) | i. | Ο ασθενής περιμένει τον γιατρό. | Hasta doktoru bekliyor. | |
+το ραντεβού | to randevú | randevu | i. | Έχω το ραντεβού στις τρεις. | Randevum saat üçte. | |
+η κλινική | i klinikí | klinik | i. | Η κλινική είναι ανοιχτή όλη μέρα. | Klinik bütün gün açık. | |
+βήχω | vího | öksürmek | f. | Βήχω όλη τη νύχτα. | Bütün gece öksürüyorum. | |
+φτερνίζομαι | fternízome | hapşırmak | f. | Φτερνίζομαι την άνοιξη. | İlkbaharda hapşırıyorum. | |
+ζαλίζομαι | zalízome | başı dönmek | f. | Ζαλίζομαι όταν σηκώνομαι γρήγορα. | Hızlı kalkınca başım dönüyor. | |
+το τραύμα | to trávma | yara | i. | Το τραύμα κλείνει σιγά σιγά. | Yara yavaş yavaş kapanıyor. | |
+το ασθενοφόρο | to asthenofóro | ambulans | i. | Το ασθενοφόρο έρχεται αμέσως. | Ambulans hemen geliyor. | |
+## Alışveriş 2
+το καλάθι | to kaláthi | sepet | i. | Το καλάθι είναι γεμάτο φρούτα. | Sepet meyveyle dolu. | |
+το ταμείο | to tamío | kasa | i. | Το ταμείο είναι δίπλα στην έξοδο. | Kasa çıkışın yanında. | |
+η κάρτα | i kárta | kart | i. | Η κάρτα δεν περνάει. | Kart geçmiyor. | |
+τα ψιλά | ta psilá | bozuk para | i. | Τα ψιλά είναι στην τσέπη μου. | Bozuk paralar cebimde. | |
+τα ρέστα | ta résta | para üstü | i. | Κράτα τα ρέστα. | Üstü kalsın. | |
+το μέγεθος | to méyethos | beden, boyut | i. | Το μέγεθος είναι λίγο μικρό. | Beden biraz küçük. | |
+το νούμερο | to número | numara (ayakkabı vb.) | i. | Το νούμερο του παπουτσιού μου είναι σαράντα. | Ayakkabı numaram kırk. | |
+το δοκιμαστήριο | to dokimastírio | deneme kabini | i. | Το δοκιμαστήριο είναι στο βάθος. | Deneme kabini en arkada. | |
+η βιτρίνα | i vitrína | vitrin | i. | Η βιτρίνα έχει ωραία ρούχα. | Vitrinde güzel kıyafetler var. | |
+το κατάστημα | to katástima | mağaza | i. | Το κατάστημα κλείνει στις εννέα. | Mağaza dokuzda kapanıyor. | μαγαζί |
+ο πελάτης | o pelátis | müşteri | i. | Ο πελάτης έχει πάντα δίκιο. | Müşteri her zaman haklıdır. | |
+η προσφορά | i prosforá | kampanya, teklif | i. | Η προσφορά ισχύει μέχρι την Κυριακή. | Kampanya pazara kadar geçerli. | |
+επιστρέφω | epistréfo | iade etmek, geri dönmek | f. | Επιστρέφω το πουκάμισο στο μαγαζί. | Gömleği mağazaya iade ediyorum. | |
+ξοδεύω | ksodévo | harcamak | f. | Ξοδεύω πολλά λεφτά για ρούχα. | Kıyafete çok para harcıyorum. | |
+το πορτοφόλι | to portofóli | cüzdan | i. | Το πορτοφόλι μου είναι άδειο. | Cüzdanım boş. | |
+## Seyahat 2
+η πτήση | i ptísi | uçuş | i. | Η πτήση για τη Ρόδο έχει καθυστέρηση. | Rodos uçuşu rötarlı. | |
+η κράτηση | i krátisi | rezervasyon | i. | Η κράτηση είναι για δύο άτομα. | Rezervasyon iki kişilik. | |
+η θέση | i thési | yer, koltuk, pozisyon | i. | Η θέση μου είναι δίπλα στο παράθυρο. | Koltuğum pencere kenarında. | |
+η αποσκευή | i aposkeví | bagaj | i. | Η αποσκευή μου είναι πολύ βαριά. | Bagajım çok ağır. | |
+η πύλη | i píli | kapı (havalimanı), giriş | i. | Η πύλη πέντε είναι εκεί. | Beş numaralı kapı şurada. | |
+ο προορισμός | o proorizmós | varış yeri | i. | Ο προορισμός μας είναι η Κέρκυρα. | Varış yerimiz Korfu. | |
+η καθυστέρηση | i kathistérisi | gecikme, rötar | i. | Η καθυστέρηση είναι μία ώρα. | Gecikme bir saat. | |
+η ακτή | i aktí | kıyı, sahil | i. | Η ακτή έχει άσπρη άμμο. | Kıyının beyaz kumu var. | |
+το κάμπινγκ | to kámping | kamp alanı | i. | Το κάμπινγκ είναι δίπλα στη θάλασσα. | Kamp alanı denizin yanında. | |
+η σκηνή | i skiní | çadır, sahne | i. | Η σκηνή χωράει τρία άτομα. | Çadır üç kişi alıyor. | |
+το αξιοθέατο | to aksiothéato | görülecek yer | i. | Το αξιοθέατο είναι ανοιχτό ως τις οκτώ. | Görülecek yer sekize kadar açık. | |
+η εκδρομή | i ekdromí | gezi, gün gezisi | i. | Η εκδρομή αρχίζει στις οκτώ. | Gezi sekizde başlıyor. | |
+το σακίδιο | to sakídio | sırt çantası | i. | Το σακίδιο έχει νερό και φαγητό. | Sırt çantasında su ve yemek var. | |
+η βίζα | i víza | vize | i. | Η βίζα είναι έτοιμη. | Vize hazır. | |
+κανονίζω | kanonízo | ayarlamak, planlamak | f. | Κανονίζω ένα ταξίδι για τον Μάιο. | Mayıs için bir yolculuk ayarlıyorum. | |
+## Ev ve Kira
+το διαμέρισμα | to diamérisma | daire | i. | Το διαμέρισμα έχει δύο δωμάτια. | Dairenin iki odası var. | |
+η πολυκατοικία | i polikatikía | apartman | i. | Η πολυκατοικία έχει έξι ορόφους. | Apartman altı katlı. | |
+ο όροφος | o órofos | kat | i. | Ο όροφος του Νίκου είναι ο τέταρτος. | Nikos'un katı dördüncü. | |
+το ενοίκιο | to eníkio | kira | i. | Το ενοίκιο είναι πολύ ακριβό. | Kira çok pahalı. | |
+ο ιδιοκτήτης | o idioktítis | ev sahibi, mal sahibi | i. | Ο ιδιοκτήτης θέλει το ενοίκιο. | Ev sahibi kirayı istiyor. | |
+το μπαλκόνι | to balkóni | balkon | i. | Το μπαλκόνι βλέπει θάλασσα. | Balkon denize bakıyor. | |
+η ταράτσα | i tarátsa | çatı terası | i. | Η ταράτσα έχει υπέροχη θέα. | Çatı terasının harika manzarası var. | |
+το ασανσέρ | to asansér | asansör | i. | Το ασανσέρ δεν δουλεύει. | Asansör çalışmıyor. | |
+το υπόγειο | to ipóyio | bodrum | i. | Το υπόγειο είναι υγρό. | Bodrum nemli. | |
+η θέρμανση | i thérmansi | ısıtma, kalorifer | i. | Η θέρμανση ανάβει τον χειμώνα. | Kalorifer kışın yanar. | |
+το ρεύμα | to révma | elektrik, akım | i. | Το ρεύμα κόπηκε. | Elektrik kesildi. | |
+η μετακόμιση | i metakómisi | taşınma | i. | Η μετακόμιση είναι κουραστική. | Taşınmak yorucu. | |
+μετακομίζω | metakomízo | taşınmak | f. | Μετακομίζω στη Θεσσαλονίκη. | Selanik'e taşınıyorum. | |
+τα έπιπλα | ta épipla | mobilya | i. | Τα έπιπλα είναι καινούργια. | Mobilyalar yeni. | |
+ο διάδρομος | o diádromos | koridor | i. | Ο διάδρομος είναι μακρύς. | Koridor uzun. | |
+## Teknoloji
+το κινητό | to kinitó | cep telefonu | i. | Το κινητό μου δεν έχει μπαταρία. | Telefonumun şarjı yok. | |
+το λάπτοπ | to láptop | dizüstü bilgisayar | i. | Το λάπτοπ είναι στην τσάντα. | Dizüstü çantada. | |
+η οθόνη | i othóni | ekran | i. | Η οθόνη είναι πολύ μικρή. | Ekran çok küçük. | |
+το πληκτρολόγιο | to pliktrolóyio | klavye | i. | Το πληκτρολόγιο έχει ελληνικά γράμματα. | Klavyede Yunan harfleri var. | |
+το διαδίκτυο | to diadíktio | internet | i. | Το διαδίκτυο είναι πολύ αργό σήμερα. | İnternet bugün çok yavaş. | |
+η ιστοσελίδα | i istoselída | web sitesi | i. | Η ιστοσελίδα δεν ανοίγει. | Web sitesi açılmıyor. | |
+το μέιλ | to méil | e-posta | i. | Στέλνω το μέιλ στον διευθυντή. | E-postayı müdüre gönderiyorum. | |
+ο κωδικός | o kodikós | şifre, kod | i. | Ο κωδικός είναι λάθος. | Şifre yanlış. | |
+η εφαρμογή | i efarmoyí | uygulama | i. | Η εφαρμογή είναι δωρεάν. | Uygulama ücretsiz. | |
+ο φορτιστής | o fortistís | şarj aleti | i. | Ο φορτιστής είναι στο γραφείο. | Şarj aleti masada. | |
+η μπαταρία | i bataría | pil, batarya | i. | Η μπαταρία τελειώνει. | Pil bitiyor. | |
+κατεβάζω | katevázo | indirmek | f. | Κατεβάζω μια εφαρμογή. | Bir uygulama indiriyorum. | | ανεβάζω
+ανεβάζω | anevázo | yüklemek (upload), yukarı çıkarmak | f. | Ανεβάζω φωτογραφίες στο διαδίκτυο. | İnternete fotoğraf yüklüyorum. | | κατεβάζω
+φορτίζω | fortízo | şarj etmek | f. | Φορτίζω το κινητό το βράδυ. | Telefonu akşam şarj ediyorum. | |
+το αρχείο | to arhío | dosya, arşiv | i. | Το αρχείο είναι πολύ μεγάλο. | Dosya çok büyük. | |
+## Duygular 2
+η λύπη | i lípi | üzüntü | i. | Η λύπη περνάει με τον καιρό. | Üzüntü zamanla geçer. | | η χαρά
+ο θυμός | o thimós | öfke | i. | Ο θυμός δεν βοηθάει. | Öfke işe yaramaz. | |
+η έκπληξη | i ékpliksi | sürpriz, şaşkınlık | i. | Η έκπληξη ήταν μεγάλη. | Sürpriz büyüktü. | |
+η ελπίδα | i elpída | umut | i. | Η ελπίδα πεθαίνει τελευταία. | Umut en son ölür. | |
+ελπίζω | elpízo | ummak | f. | Ελπίζω να έρθεις. | Umarım gelirsin. | |
+ανησυχώ | anisihó | endişelenmek | f. | Ανησυχώ για τις εξετάσεις. | Sınavlar için endişeleniyorum. | |
+βαριέμαι | variéme | sıkılmak, canı istememek | f. | Βαριέμαι στο σπίτι. | Evde sıkılıyorum. | |
+ντρέπομαι | drépome | utanmak | f. | Ντρέπομαι να μιλήσω μπροστά σε κόσμο. | Kalabalık önünde konuşmaya utanıyorum. | |
+ενθουσιασμένος | enthusiazménos | heyecanlı, coşkulu | s. | Ο γιος μου είναι ενθουσιασμένος με το δώρο. | Oğlum hediyeyle çok heyecanlı. | |
+αγχωμένος | anhoménos | stresli, gergin | s. | Ο φοιτητής είναι αγχωμένος πριν την εξέταση. | Öğrenci sınavdan önce stresli. | | ήρεμος
+περήφανος | perífanos | gururlu | s. | Ο πατέρας είναι περήφανος για την κόρη του. | Baba kızıyla gurur duyuyor. | |
+η μοναξιά | i monaksiá | yalnızlık | i. | Η μοναξιά είναι δύσκολη. | Yalnızlık zordur. | |
+ζηλεύω | zilévo | kıskanmak | f. | Ζηλεύω τη φίλη μου. | Arkadaşımı kıskanıyorum. | |
+το χαμόγελο | to hamóyelo | gülümseme | i. | Το χαμόγελο του μωρού είναι γλυκό. | Bebeğin gülümsemesi tatlı. | |
+χαμογελάω | hamoyeláo | gülümsemek | f. | Χαμογελάω στη φωτογραφία. | Fotoğrafta gülümsüyorum. | |
+## Karakter
+τεμπέλης | tembélis | tembel | s. | Ο γάτος μου είναι πολύ τεμπέλης. | Kedim çok tembel. | | εργατικός
+εργατικός | ergatikós | çalışkan | s. | Ο μαθητής είναι εργατικός. | Öğrenci çalışkan. | | τεμπέλης
+ειλικρινής | ilikrinís | dürüst, samimi | s. | Ο φίλος μου είναι ειλικρινής. | Arkadaşım dürüst. | |
+ντροπαλός | dropalós | utangaç | s. | Ο μικρός είναι ντροπαλός. | Ufaklık utangaç. | |
+θαρραλέος | tharaléos | cesur | s. | Ο πυροσβέστης είναι θαρραλέος. | İtfaiyeci cesur. | γενναίος |
+γενναιόδωρος | yeneódoros | cömert | s. | Ο παππούς είναι γενναιόδωρος. | Dede cömert. | | τσιγκούνης
+τσιγκούνης | tsingúnis | cimri | s. | Ο γείτονας είναι τσιγκούνης. | Komşu cimri. | | γενναιόδωρος
+υπομονετικός | ipomonetikós | sabırlı | s. | Ο δάσκαλος είναι υπομονετικός. | Öğretmen sabırlı. | |
+αγενής | ayenís | kaba | s. | Ο πελάτης ήταν αγενής. | Müşteri kabaydı. | | ευγενικός
+φιλικός | filikós | arkadaş canlısı, samimi | s. | Ο σκύλος είναι πολύ φιλικός. | Köpek çok cana yakın. | |
+σοβαρός | sovarós | ciddi | s. | Ο διευθυντής είναι σοβαρός άνθρωπος. | Müdür ciddi bir insan. | |
+περίεργος | períergos | meraklı, tuhaf | s. | Ο μικρός είναι πολύ περίεργος. | Ufaklık çok meraklı. | |
+κοινωνικός | kinonikós | sosyal, girişken | s. | Ο αδελφός μου είναι κοινωνικός. | Kardeşim sosyal biri. | |
+εγωιστής | egoistís | bencil | s. | Ο Νίκος είναι λίγο εγωιστής. | Nikos biraz bencil. | |
+ο χαρακτήρας | o haraktíras | karakter | i. | Ο χαρακτήρας του είναι δύσκολος. | Onun karakteri zor. | |
+## İş Hayatı
+ο διευθυντής | o diefthindís | müdür | i. | Ο διευθυντής είναι σε συνάντηση. | Müdür toplantıda. | |
+η εταιρεία | i etería | şirket | i. | Η εταιρεία έχει πενήντα υπαλλήλους. | Şirketin elli çalışanı var. | |
+ο μισθός | o misthós | maaş | i. | Ο μισθός είναι χαμηλός. | Maaş düşük. | |
+η συνέντευξη | i sinéndefksi | mülakat, röportaj | i. | Η συνέντευξη είναι αύριο το πρωί. | Mülakat yarın sabah. | |
+το βιογραφικό | to viografikó | özgeçmiş (CV) | i. | Στέλνω το βιογραφικό μου στην εταιρεία. | Özgeçmişimi şirkete gönderiyorum. | |
+η άδεια | i ádia | izin, ruhsat | i. | Η άδεια του Κώστα αρχίζει τη Δευτέρα. | Kostas'ın izni pazartesi başlıyor. | |
+η σύνταξη | i síndaksi | emeklilik, emekli maaşı | i. | Η σύνταξη του παππού είναι μικρή. | Dedemin emekli maaşı az. | |
+άνεργος | ánergos | işsiz | s. | Ο ξάδελφός μου είναι άνεργος. | Kuzenim işsiz. | |
+προσλαμβάνω | proslamváno | işe almak | f. | Προσλαμβάνω έναν νέο υπάλληλο. | Yeni bir çalışan işe alıyorum. | | απολύω
+απολύω | apolío | işten çıkarmak | f. | Δεν απολύω κανέναν. | Kimseyi işten çıkarmıyorum. | | προσλαμβάνω
+η ομάδα | i omáda | takım, ekip | i. | Η ομάδα μας κερδίζει. | Takımımız kazanıyor. | |
+το συμβόλαιο | to simvóleo | sözleşme | i. | Υπογράφω το συμβόλαιο. | Sözleşmeyi imzalıyorum. | |
+η ευθύνη | i efthíni | sorumluluk | i. | Η ευθύνη είναι δική μου. | Sorumluluk benim. | |
+η εμπειρία | i embiría | deneyim | i. | Η εμπειρία είναι σημαντική. | Deneyim önemli. | |
+το έργο | to érgo | proje, eser, iş | i. | Το έργο τελειώνει τον Ιούνιο. | Proje haziranda bitiyor. | |
+## Şehir 2
+το κέντρο | to kéndro | merkez | i. | Το κέντρο της πόλης έχει κίνηση. | Şehir merkezi kalabalık. | |
+το πεζοδρόμιο | to pezodrómio | kaldırım | i. | Το πεζοδρόμιο είναι στενό. | Kaldırım dar. | |
+το φανάρι | to fanári | trafik ışığı, fener | i. | Το φανάρι είναι κόκκινο. | Trafik ışığı kırmızı. | |
+η διασταύρωση | i diastávrosi | kavşak | i. | Η διασταύρωση είναι επικίνδυνη. | Kavşak tehlikeli. | |
+η λεωφόρος | i leofóros | bulvar, cadde | i. | Η λεωφόρος έχει πολλά μαγαζιά. | Caddede çok dükkân var. | |
+το πάρκινγκ | to párking | otopark | i. | Το πάρκινγκ είναι γεμάτο. | Otopark dolu. | |
+η στάση | i stási | durak | i. | Η στάση του λεωφορείου είναι εδώ. | Otobüs durağı burada. | |
+ο δήμος | o dímos | belediye | i. | Ο δήμος καθαρίζει τους δρόμους. | Belediye sokakları temizliyor. | |
+το δημαρχείο | to dimarhío | belediye binası | i. | Το δημαρχείο είναι στην πλατεία. | Belediye binası meydanda. | |
+η κίνηση | i kínisi | trafik, hareket | i. | Η κίνηση είναι μεγάλη το πρωί. | Sabah trafik yoğun. | |
+το κτίριο | to ktírio | bina | i. | Το κτίριο είναι πολύ ψηλό. | Bina çok yüksek. | |
+η περιοχή | i periohí | bölge, semt | i. | Η περιοχή είναι ήσυχη. | Bölge sessiz. | |
+ο πεζός | o pezós | yaya | i. | Ο πεζός περνάει τον δρόμο. | Yaya karşıdan karşıya geçiyor. | |
+το μετρό | to metró | metro | i. | Το μετρό είναι γρήγορο. | Metro hızlı. | |
+το προάστιο | to proástio | banliyö | i. | Το προάστιο είναι μακριά από το κέντρο. | Banliyö merkeze uzak. | |
+## Doğa 2
+το ποτάμι | to potámi | nehir | i. | Το ποτάμι είναι βαθύ. | Nehir derin. | |
+η λίμνη | i límni | göl | i. | Η λίμνη είναι παγωμένη. | Göl donmuş. | |
+το δάσος | to dásos | orman | i. | Το δάσος είναι πυκνό. | Orman sık. | |
+ο βράχος | o vráhos | kaya | i. | Ο βράχος είναι στη θάλασσα. | Kaya denizde. | |
+η πέτρα | i pétra | taş | i. | Η πέτρα είναι βαριά. | Taş ağır. | |
+η άμμος | i ámos | kum | i. | Η άμμος καίει το μεσημέρι. | Kum öğlen yakıyor. | |
+το κύμα | to kíma | dalga | i. | Το κύμα είναι μεγάλο σήμερα. | Bugün dalga büyük. | |
+το φεγγάρι | to fengári | ay (gökteki) | i. | Το φεγγάρι είναι γεμάτο απόψε. | Bu gece dolunay. | |
+το αστέρι | to astéri | yıldız | i. | Το αστέρι λάμπει στον ουρανό. | Yıldız gökyüzünde parlıyor. | |
+ο λόφος | o lófos | tepe | i. | Ο λόφος έχει ωραία θέα. | Tepenin güzel manzarası var. | |
+το χόρτο | to hórto | ot, çimen | i. | Το χόρτο είναι πράσινο. | Çimen yeşil. | |
+το φύλλο | to fílo | yaprak, sayfa | i. | Το φύλλο πέφτει από το δέντρο. | Yaprak ağaçtan düşüyor. | |
+η φύση | i físi | doğa | i. | Η φύση είναι όμορφη την άνοιξη. | Doğa ilkbaharda güzel. | |
+το ζώο | to zóo | hayvan | i. | Το ζώο ζει στο δάσος. | Hayvan ormanda yaşıyor. | |
+ο κόλπος | o kólpos | körfez | i. | Ο κόλπος είναι ήρεμος. | Körfez sakin. | |
+## Zaman 2
+το λεπτό | to leptó | dakika | i. | Το λεπτό έχει εξήντα δευτερόλεπτα. | Bir dakikada altmış saniye var. | |
+το δευτερόλεπτο | to defterólepto | saniye | i. | Το δευτερόλεπτο περνάει γρήγορα. | Saniye çabuk geçiyor. | |
+το μεσημέρι | to mesiméri | öğle | i. | Το μεσημέρι κάνει ζέστη. | Öğlen hava sıcak. | |
+η νύχτα | i níhta | gece | i. | Η νύχτα είναι ήσυχη. | Gece sessiz. | |
+το απόγευμα | to apóyevma | öğleden sonra | i. | Το απόγευμα πάω γυμναστήριο. | Öğleden sonra spor salonuna gidiyorum. | |
+μεθαύριο | methávrio | öbür gün | zf. | Φεύγω μεθαύριο. | Öbür gün gidiyorum. | |
+προχθές | prohthés | evvelsi gün | zf. | Προχθές ήμουν άρρωστος. | Evvelsi gün hastaydım. | |
+αργότερα | argótera | daha sonra | zf. | Τα λέμε αργότερα. | Sonra görüşürüz. | |
+ο αιώνας | o eónas | yüzyıl | i. | Ο αιώνας μας έχει πολλή τεχνολογία. | Yüzyılımızda çok teknoloji var. | |
+η δεκαετία | i dekaetía | on yıl | i. | Η δεκαετία του ογδόντα ήταν ωραία. | Seksenli yıllar güzeldi. | |
+απόψε | apópse | bu akşam, bu gece | zf. | Απόψε τρώμε έξω. | Bu akşam dışarıda yiyoruz. | |
+φέτος | fétos | bu yıl | zf. | Φέτος πάμε στην Κρήτη. | Bu yıl Girit'e gidiyoruz. | |
+πέρσι | pérsi | geçen yıl | zf. | Πέρσι ήμασταν στη Ρόδο. | Geçen yıl Rodos'taydık. | |
+το μέλλον | to mélon | gelecek | i. | Το μέλλον είναι άγνωστο. | Gelecek bilinmez. | | το παρελθόν
+το παρελθόν | to parelthón | geçmiş | i. | Το παρελθόν δεν γυρίζει. | Geçmiş geri gelmez. | | το μέλλον
+## Fiiller A2-1
+χρησιμοποιώ | hrisimopió | kullanmak | f. | Χρησιμοποιώ το λεξικό κάθε μέρα. | Sözlüğü her gün kullanıyorum. | |
+κερδίζω | kerdízo | kazanmak | f. | Κερδίζω πάντα στο τάβλι. | Tavlada hep kazanırım. | | χάνω
+πιστεύω | pistévo | inanmak, sanmak | f. | Πιστεύω ότι έχεις δίκιο. | Bence haklısın. | |
+αποφασίζω | apofasízo | karar vermek | f. | Αποφασίζω να μείνω. | Kalmaya karar veriyorum. | |
+διαλέγω | dialégo | seçmek | f. | Διαλέγω το κόκκινο φόρεμα. | Kırmızı elbiseyi seçiyorum. | |
+μου αρέσει | mu arési | hoşuma gidiyor, seviyorum | f. | Μου αρέσει η ελληνική μουσική. | Yunan müziğini seviyorum. | |
+μοιάζω | miázo | benzemek | f. | Μοιάζω στη μητέρα μου. | Anneme benziyorum. | |
+κουβαλάω | kuvaláo | taşımak | f. | Κουβαλάω τις σακούλες στο σπίτι. | Poşetleri eve taşıyorum. | |
+σπουδάζω | spudázo | (üniversitede) okumak | f. | Σπουδάζω νομικά στην Αθήνα. | Atina'da hukuk okuyorum. | |
+ονειρεύομαι | onirévome | hayal etmek, rüya görmek | f. | Ονειρεύομαι ένα σπίτι στο νησί. | Adada bir ev hayal ediyorum. | |
+κερνάω | kernáo | ısmarlamak | f. | Κερνάω καφέ σήμερα. | Bugün kahveler benden. | |
+συμφωνώ | simfonó | aynı fikirde olmak | f. | Συμφωνώ μαζί σου. | Seninle aynı fikirdeyim. | | διαφωνώ
+διαφωνώ | diafonó | katılmamak | f. | Διαφωνώ με την απόφαση. | Karara katılmıyorum. | | συμφωνώ
+εμπιστεύομαι | embistévome | güvenmek | f. | Εμπιστεύομαι τον φίλο μου. | Arkadaşıma güveniyorum. | |
+ελέγχω | eléngho | kontrol etmek | f. | Ελέγχω τα μέιλ το πρωί. | Sabah e-postaları kontrol ediyorum. | |
+## Fiiller A2-2
+γεμίζω | yemízo | doldurmak | f. | Γεμίζω το ποτήρι με νερό. | Bardağı suyla dolduruyorum. | | αδειάζω
+αδειάζω | adiázo | boşaltmak | f. | Αδειάζω το καλάθι. | Sepeti boşaltıyorum. | | γεμίζω
+σπάω | spáo | kırmak | f. | Σπάω τα αυγά για την ομελέτα. | Omlet için yumurtaları kırıyorum. | |
+φτιάχνω | ftiáhno | yapmak, tamir etmek | f. | Φτιάχνω καφέ για όλους. | Herkese kahve yapıyorum. | |
+ανάβω | anávo | yakmak, açmak (ışık) | f. | Ανάβω το φως. | Işığı yakıyorum. | | σβήνω
+σβήνω | svíno | söndürmek, silmek | f. | Σβήνω το κερί. | Mumu söndürüyorum. | | ανάβω
+πετάω | petáo | uçmak, atmak | f. | Πετάω τα σκουπίδια. | Çöpleri atıyorum. | |
+πέφτω | péfto | düşmek | f. | Πέφτω συχνά με το ποδήλατο. | Bisikletle sık düşüyorum. | |
+σπρώχνω | spróhno | itmek | f. | Σπρώχνω την πόρτα. | Kapıyı itiyorum. | | τραβάω
+τραβάω | traváo | çekmek | f. | Τραβάω την καρέκλα. | Sandalyeyi çekiyorum. | | σπρώχνω
+ρίχνω | ríhno | atmak, dökmek | f. | Ρίχνω αλάτι στο φαγητό. | Yemeğe tuz atıyorum. | |
+μαζεύω | mazévo | toplamak | f. | Μαζεύω τα παιχνίδια από το πάτωμα. | Oyuncakları yerden topluyorum. | |
+κρύβω | krívo | saklamak | f. | Κρύβω το δώρο στη ντουλάπα. | Hediyeyi dolaba saklıyorum. | |
+δανείζω | danízo | ödünç vermek | f. | Δανείζω το βιβλίο στη Μαρία. | Kitabı Maria'ya ödünç veriyorum. | |
+χορταίνω | horténo | doymak | f. | Χορταίνω γρήγορα. | Çabuk doyuyorum. | |
+## Fiiller A2-3
+συστήνω | sistíno | tanıştırmak, tavsiye etmek | f. | Συστήνω τον φίλο μου στους γονείς μου. | Arkadaşımı aileme tanıştırıyorum. | |
+καλώ | kaló | çağırmak, aramak | f. | Καλώ ταξί. | Taksi çağırıyorum. | |
+προσκαλώ | proskaló | davet etmek | f. | Προσκαλώ όλους στο πάρτι. | Herkesi partiye davet ediyorum. | |
+γιορτάζω | yiortázo | kutlamak | f. | Γιορτάζω τα γενέθλιά μου στο σπίτι. | Doğum günümü evde kutluyorum. | |
+ευχαριστιέμαι | efharistiéme | keyif almak | f. | Ευχαριστιέμαι τη βόλτα στη θάλασσα. | Deniz kenarındaki yürüyüşten keyif alıyorum. | |
+ενδιαφέρομαι | endiaférome | ilgilenmek | f. | Ενδιαφέρομαι για την ιστορία. | Tarihle ilgileniyorum. | |
+συζητάω | sizitáo | tartışmak, konuşmak | f. | Συζητάω με τον αδελφό μου. | Kardeşimle konuşuyorum. | |
+επαναλαμβάνω | epanalamváno | tekrarlamak | f. | Επαναλαμβάνω τις λέξεις. | Kelimeleri tekrarlıyorum. | |
+μεταφράζω | metafrázo | çevirmek (dil) | f. | Μεταφράζω το κείμενο στα τουρκικά. | Metni Türkçeye çeviriyorum. | |
+προφέρω | proféro | telaffuz etmek | f. | Προφέρω σωστά τη λέξη. | Kelimeyi doğru telaffuz ediyorum. | |
+σημειώνω | simióno | not almak, işaretlemek | f. | Σημειώνω τις καινούργιες λέξεις. | Yeni kelimeleri not alıyorum. | |
+μετράω | metráo | saymak, ölçmek | f. | Μετράω τα λεφτά. | Parayı sayıyorum. | |
+συγκρίνω | sinkríno | karşılaştırmak | f. | Συγκρίνω τις τιμές. | Fiyatları karşılaştırıyorum. | |
+περιγράφω | perigráfo | tarif etmek, betimlemek | f. | Περιγράφω το σπίτι μου. | Evimi anlatıyorum. | |
+διορθώνω | diorthóno | düzeltmek | f. | Διορθώνω τα λάθη μου. | Hatalarımı düzeltiyorum. | |
+## Sıfatlar A2
+ασφαλής | asfalís | güvenli | s. | Ο δρόμος είναι ασφαλής. | Yol güvenli. | | επικίνδυνος
+επικίνδυνος | epikíndinos | tehlikeli | s. | Ο δρόμος είναι επικίνδυνος τη νύχτα. | Yol gece tehlikeli. | | ασφαλής
+διάσημος | diásimos | ünlü | s. | Ο τραγουδιστής είναι διάσημος. | Şarkıcı ünlü. | γνωστός |
+συνηθισμένος | sinithizménos | alışılmış, sıradan | s. | Ο καιρός είναι συνηθισμένος για τον Μάρτιο. | Hava mart için olağan. | |
+απλός | aplós | basit, sade | s. | Ο τρόπος είναι απλός. | Yöntem basit. | | περίπλοκος
+περίπλοκος | períplokos | karmaşık | s. | Ο κανόνας είναι περίπλοκος. | Kural karmaşık. | | απλός
+δημόσιος | dimósios | kamu, devlet | s. | Ο δημόσιος τομέας είναι μεγάλος. | Kamu sektörü büyük. | | ιδιωτικός
+ιδιωτικός | idiotikós | özel | s. | Ο κήπος είναι ιδιωτικός. | Bahçe özel. | | δημόσιος
+τοπικός | topikós | yerel | s. | Ο τοπικός φούρνος έχει καλό ψωμί. | Yerel fırının ekmeği iyi. | |
+διεθνής | diethnís | uluslararası | s. | Ο αγώνας είναι διεθνής. | Maç uluslararası. | |
+μοντέρνος | mondérnos | modern | s. | Ο σταθμός είναι μοντέρνος. | İstasyon modern. | | παραδοσιακός
+παραδοσιακός | paradosiakós | geleneksel | s. | Ο χορός είναι παραδοσιακός. | Dans geleneksel. | | μοντέρνος
+ίδιος | ídios | aynı | s. | Ο λογαριασμός είναι ίδιος με χθες. | Hesap dünküyle aynı. | | διαφορετικός
+διαφορετικός | diaforetikós | farklı | s. | Ο καιρός είναι διαφορετικός εδώ. | Burada hava farklı. | | ίδιος
+τελευταίος | teleftéos | son | s. | Ο τελευταίος σταθμός είναι ο Πειραιάς. | Son istasyon Pire. | | πρώτος

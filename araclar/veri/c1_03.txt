@@ -1,0 +1,192 @@
+## Fiiller C1-3
+απαλλάσσω | apaláso | muaf tutmak, kurtarmak | f. | Σε απαλλάσσω από την υποχρέωση. | Seni yükümlülükten muaf tutuyorum. | |
+επιβαρύνω | epivaríno | yük bindirmek, ağırlaştırmak | f. | Δεν θέλω να σε επιβαρύνω με τα προβλήματά μου. | Seni sorunlarımla yüklemek istemem. | |
+ελαφρύνω | elafríno | hafifletmek | f. | Ελαφρύνω το φορτίο της ομάδας. | Ekibin yükünü hafifletiyorum. | |
+συμβιβάζομαι | simvivázome | uzlaşmak, razı olmak | f. | Δεν συμβιβάζομαι με τη μετριότητα. | Vasatlığa razı olmam. | |
+υποχωρώ | ipohoró | geri adım atmak | f. | Υποχωρώ για να μη χαλάσει η συμφωνία. | Anlaşma bozulmasın diye geri adım atıyorum. | |
+εμμένω | eméno | ısrar etmek | f. | Εμμένω στην αρχική μου θέση. | İlk tutumumda ısrar ediyorum. | |
+ενδίδω | endído | boyun eğmek | f. | Δεν ενδίδω στις πιέσεις. | Baskılara boyun eğmiyorum. | |
+καταφεύγω | katafévgo | başvurmak, sığınmak | f. | Καταφεύγω στη δικαιοσύνη. | Yargıya başvuruyorum. | |
+προσφεύγω | prosfévgo | dava açmak, başvurmak | f. | Προσφεύγω στο Συμβούλιο της Επικρατείας. | Danıştay'a başvuruyorum. | |
+αναφέρομαι | anaférome | değinmek | f. | Αναφέρομαι στο προηγούμενο άρθρο. | Önceki maddeye değiniyorum. | |
+παραπέμπω | parapémbo | yönlendirmek, sevk etmek | f. | Παραπέμπω τον ασθενή σε ειδικό. | Hastayı uzmana sevk ediyorum. | |
+διαμεσολαβώ | diamesolavó | aracılık etmek | f. | Διαμεσολαβώ ανάμεσα στους δύο αδελφούς. | İki kardeş arasında aracılık ediyorum. | |
+συντονίζω | sindonízo | koordine etmek | f. | Συντονίζω τις ομάδες διάσωσης. | Kurtarma ekiplerini koordine ediyorum. | |
+εποπτεύω | epoptévo | denetlemek, gözetmek | f. | Εποπτεύω την κατασκευή του έργου. | Projenin yapımını denetliyorum. | |
+επικαλύπτω | epikalípto | örtüşmek, üstünü örtmek | f. | Επικαλύπτω το πάτωμα με χαρτόνι πριν βάψω. | Boyamadan önce zemini kartonla örtüyorum. | |
+## Soyut İsimler C1-2
+η αναγκαιότητα | i anangeótita | gereklilik | i. | Η αναγκαιότητα των μεταρρυθμίσεων είναι προφανής. | Reformların gerekliliği açık. | |
+η σκοπιμότητα | i skopimótita | amaca uygunluk, çıkar hesabı | i. | Η σκοπιμότητα της απόφασης αμφισβητείται. | Kararın amaca uygunluğu sorgulanıyor. | |
+η αποτελεσματικότητα | i apotelezmatikótita | etkililik | i. | Η αποτελεσματικότητα του εμβολίου είναι υψηλή. | Aşının etkililiği yüksek. | |
+η εφικτότητα | i efiktótita | uygulanabilirlik | i. | Η εφικτότητα του σχεδίου εξετάζεται. | Planın uygulanabilirliği inceleniyor. | |
+η συμβατότητα | i simvatótita | uyumluluk | i. | Η συμβατότητα του λογισμικού ελέγχθηκε. | Yazılımın uyumluluğu kontrol edildi. | |
+η ισονομία | i isonomía | yasa önünde eşitlik | i. | Η ισονομία είναι αρχή του κράτους δικαίου. | Yasa önünde eşitlik hukuk devletinin ilkesidir. | |
+η αναλογικότητα | i analoyikótita | orantılılık | i. | Η αναλογικότητα της ποινής εξετάστηκε. | Cezanın orantılılığı incelendi. | |
+η επικουρικότητα | i epikurikótita | ikincillik (yetki) | i. | Η επικουρικότητα είναι αρχή της ΕΕ. | İkincillik AB'nin bir ilkesidir. | |
+η αμεροληψία | i amerolipsía | tarafsızlık | i. | Η αμεροληψία του διαιτητή αμφισβητήθηκε. | Hakemin tarafsızlığı sorgulandı. | |
+η αυτονομία | i aftonomía | özerklik | i. | Η αυτονομία του πανεπιστημίου είναι σημαντική. | Üniversitenin özerkliği önemli. | |
+η ετερότητα | i eterótita | ötekilik | i. | Η ετερότητα πρέπει να γίνεται σεβαστή. | Ötekiliğe saygı gösterilmeli. | |
+η ομοιογένεια | i omioyénia | homojenlik | i. | Η ομοιογένεια του δείγματος είναι μικρή. | Örneklemin homojenliği düşük. | |
+η ασυνέχεια | i asinéhia | süreksizlik | i. | Η ασυνέχεια της πολιτικής βλάπτει την οικονομία. | Politikanın süreksizliği ekonomiye zarar veriyor. | |
+η διαλλακτικότητα | i dialaktikótita | uzlaşmacılık | i. | Η διαλλακτικότητα του προέδρου έλυσε την κρίση. | Başkanın uzlaşmacılığı krizi çözdü. | |
+η αδιαλλαξία | i adialaksía | uzlaşmazlık | i. | Η αδιαλλαξία των δύο πλευρών παρέτεινε τη σύγκρουση. | İki tarafın uzlaşmazlığı çatışmayı uzattı. | |
+## Basın Dili
+η ανακοίνωση | i anakínosi | duyuru, bildiri | i. | Η ανακοίνωση της κυβέρνησης ήρθε το βράδυ. | Hükümetin bildirisi akşam geldi. | |
+η διάσκεψη τύπου | i diáskepsi típu | basın toplantısı | i. | Η διάσκεψη τύπου άρχισε με καθυστέρηση. | Basın toplantısı gecikmeyle başladı. | |
+ο κυβερνητικός εκπρόσωπος | o kivernitikós ekprósopos | hükümet sözcüsü | i. | Ο κυβερνητικός εκπρόσωπος απάντησε στις ερωτήσεις. | Hükümet sözcüsü soruları yanıtladı. | |
+η αντίδραση | i andídrasi | tepki | i. | Η αντίδραση της αντιπολίτευσης ήταν άμεση. | Muhalefetin tepkisi anlıktı. | |
+η επίκριση | i epíkrisi | eleştiri, kınama | i. | Η επίκριση της Ευρώπης ήταν σφοδρή. | Avrupa'nın eleştirisi sertti. | |
+το παρασκήνιο | to paraskínio | perde arkası | i. | Το παρασκήνιο της συμφωνίας αποκαλύφθηκε. | Anlaşmanın perde arkası ortaya çıktı. | |
+η αποκάλυψη | i apokálipsi | ifşa, vahiy | i. | Η αποκάλυψη του σκανδάλου έριξε την κυβέρνηση. | Skandalın ifşası hükümeti düşürdü. | |
+το πρωτοσέλιδο | to protosélido | ön sayfa, manşet | i. | Το πρωτοσέλιδο ήταν για τον σεισμό. | Ön sayfa depremle ilgiliydi. | |
+η ειδησεογραφία | i idiseografía | haber içeriği | i. | Η ειδησεογραφία της ημέρας ήταν βαριά. | Günün haberleri ağırdı. | |
+η εφημερίδα της Κυριακής | i efimerída tis kiriakís | pazar gazetesi | i. | Η εφημερίδα της Κυριακής έχει ένθετα. | Pazar gazetesinin ekleri var. | |
+το ένθετο | to éntheto | ek (gazete) | i. | Το ένθετο για τα βιβλία βγαίνει κάθε Σάββατο. | Kitap eki her cumartesi çıkıyor. | |
+ο συντάκτης | o sindáktis | muhabir, yazar | i. | Ο συντάκτης υπέγραψε το άρθρο. | Muhabir makaleyi imzaladı. | |
+ο αρχισυντάκτης | o arhisindáktis | yazı işleri müdürü | i. | Ο αρχισυντάκτης ενέκρινε το πρωτοσέλιδο. | Yazı işleri müdürü manşeti onayladı. | |
+η επικαιρότητα | i epikerótita | güncel olaylar | i. | Η επικαιρότητα κυριαρχείται από τις εκλογές. | Gündemde seçimler hâkim. | |
+η ατζέντα | i adzénda | gündem, ajanda | i. | Η ατζέντα της συνάντησης ήταν φορτωμένη. | Toplantı gündemi yoğundu. | |
+## Şehir Sorunları
+η κυκλοφοριακή αναρχία | i kikloforiakí anarhía | trafik kaosu | i. | Η κυκλοφοριακή αναρχία κάνει τη ζωή δύσκολη. | Trafik kaosu hayatı zorlaştırıyor. | |
+η αστεγία | i asteyía | evsizlik | i. | Η αστεγία αυξήθηκε στο κέντρο. | Merkezde evsizlik arttı. | |
+η εγκληματικότητα | i englimatikótita | suç oranı | i. | Η εγκληματικότητα μειώθηκε φέτος. | Suç oranı bu yıl düştü. | |
+η υποβάθμιση | i ipováthmisi | çöküntü, bozulma | i. | Η υποβάθμιση του ιστορικού κέντρου είναι ορατή. | Tarihi merkezin bozulması gözle görülüyor. | |
+η γκετοποίηση | i getopíisi | gettolaşma | i. | Η γκετοποίηση κάποιων γειτονιών ανησυχεί. | Bazı mahallelerin gettolaşması endişe veriyor. | |
+τα γκράφιτι | ta gráfiti | grafiti | i. | Τα γκράφιτι καλύπτουν τους τοίχους. | Grafitiler duvarları kaplıyor. | |
+η ρύπανση της ατμόσφαιρας | i rípansi tis atmósferas | hava kirliliği | i. | Η ρύπανση της ατμόσφαιρας ξεπέρασε τα όρια. | Hava kirliliği sınırları aştı. | |
+η αιθαλομίχλη | i ethalomíhli | duman sisi | i. | Η αιθαλομίχλη σκέπασε την πόλη. | Duman sisi şehri kapladı. | |
+η έλλειψη στάθμευσης | i élipsi státhmefsis | park yeri eksikliği | i. | Η έλλειψη στάθμευσης είναι μόνιμο πρόβλημα. | Park yeri eksikliği kalıcı bir sorun. | |
+η στεγαστική κρίση | i stegastikí krísi | konut krizi | i. | Η στεγαστική κρίση πλήττει τους νέους. | Konut krizi gençleri vuruyor. | |
+η βραχυχρόνια μίσθωση | i vrahihrónia místhosi | kısa süreli kiralama | i. | Η βραχυχρόνια μίσθωση ανέβασε τα ενοίκια. | Kısa süreli kiralama kiraları yükseltti. | |
+το μίσθωμα | to místhoma | kira bedeli | i. | Το μίσθωμα αυξάνεται κάθε χρόνο. | Kira bedeli her yıl artıyor. | |
+η έξωση | i éksosi | tahliye (kiracı) | i. | Η έξωση του ενοικιαστή αποφασίστηκε. | Kiracının tahliyesine karar verildi. | |
+η ηχομόνωση | i ihomónosi | ses yalıtımı | i. | Η ηχομόνωση του διαμερίσματος είναι κακή. | Dairenin ses yalıtımı kötü. | |
+η απομόνωση | i apomónosi | yalnızlık, izolasyon | i. | Η απομόνωση των ηλικιωμένων στις πόλεις είναι πρόβλημα. | Şehirlerde yaşlıların yalnızlığı bir sorun. | |
+## Sıfatlar C1-3
+ευερέθιστος | everéthistos | çabuk sinirlenen | s. | Ο προϊστάμενος είναι ευερέθιστος. | Amir çabuk sinirleniyor. | |
+ευφάνταστος | efándastos | yaratıcı, hayal gücü geniş | s. | Ο σκηνοθέτης είναι ευφάνταστος. | Yönetmen hayal gücü geniş biri. | |
+ευφυής | efiís | zeki | s. | Ο ευφυής μαθητής λύνει τα πάντα. | Zeki öğrenci her şeyi çözüyor. | |
+ευκατάστατος | efkatástatos | hali vakti yerinde | s. | Ο θείος είναι ευκατάστατος. | Amca varlıklı. | |
+ευάερος | eváeros | havadar | s. | Ο χώρος είναι ευάερος και ευήλιος. | Mekân havadar ve güneşli. | |
+ευήλιος | evílios | güneşli (mekân) | s. | Ο ευήλιος χώρος είναι ιδανικός για γραφείο. | Güneşli mekân ofis için ideal. | |
+ευκολόπιστος | efkolópistos | saf, her şeye inanan | s. | Ο ευκολόπιστος θείος πίστεψε την απάτη. | Saf amca dolandırıcılığa inandı. | |
+δύσπιστος | dízpistos | kuşkucu | s. | Ο δύσπιστος πελάτης ζήτησε απόδειξη. | Kuşkucu müşteri kanıt istedi. | |
+δυσπρόσιτος | disprósitos | ulaşılması zor | s. | Ο δυσπρόσιτος οικισμός δεν έχει δρόμο. | Ulaşılması zor yerleşimin yolu yok. | |
+δυσάρεστος | disárestos | hoş olmayan | s. | Ο δυσάρεστος καιρός μας κράτησε μέσα. | Hoş olmayan hava bizi içeride tuttu. | | ευχάριστος
+δυσνόητος | diznóitos | anlaşılması güç | s. | Ο δυσνόητος όρος εξηγείται στο τέλος. | Anlaşılması güç terim sonda açıklanıyor. | |
+δυσανάγνωστος | disanágnostos | okunaksız | s. | Ο γραφικός χαρακτήρας είναι δυσανάγνωστος. | El yazısı okunaksız. | |
+δυσλειτουργικός | dislituryikós | işlevini yitirmiş | s. | Ο μηχανισμός είναι δυσλειτουργικός. | Mekanizma düzgün çalışmıyor. | |
+δυσκίνητος | diskínitos | hantal | s. | Ο κρατικός μηχανισμός είναι δυσκίνητος. | Devlet mekanizması hantal. | | ευκίνητος
+ευκίνητος | efkínitos | çevik | s. | Ο γάτος είναι ευκίνητος. | Kedi çevik. | | δυσκίνητος
+## Savunma ve Güvenlik
+οι ένοπλες δυνάμεις | i énoples dinámis | silahlı kuvvetler | i. | Οι ένοπλες δυνάμεις βοήθησαν στις πλημμύρες. | Silahlı kuvvetler sellerde yardım etti. | |
+ο φαντάρος | o fandáros | er, asker | i. | Ο φαντάρος πήρε άδεια για τα Χριστούγεννα. | Er Noel için izin aldı. | |
+ο αξιωματικός | o aksiomatikós | subay | i. | Ο αξιωματικός έδωσε διαταγή. | Subay emir verdi. | |
+η διαταγή | i diatayí | emir | i. | Η διαταγή εκτελέστηκε αμέσως. | Emir hemen uygulandı. | |
+το στρατόπεδο | to stratópedo | kışla, kamp | i. | Το στρατόπεδο είναι έξω από την πόλη. | Kışla şehir dışında. | |
+η άμυνα | i ámina | savunma | i. | Η άμυνα της χώρας ενισχύθηκε. | Ülkenin savunması güçlendirildi. | |
+η κατασκοπεία | i kataskopía | casusluk | i. | Η κατασκοπεία είναι σοβαρό αδίκημα. | Casusluk ağır bir suç. | |
+ο κατάσκοπος | o katáskopos | casus | i. | Ο κατάσκοπος συνελήφθη στο λιμάνι. | Casus limanda yakalandı. | |
+η τρομοκρατία | i tromokratía | terörizm | i. | Η τρομοκρατία απειλεί την ειρήνη. | Terörizm barışı tehdit ediyor. | |
+η ασφάλεια των συνόρων | i asfália ton sinóron | sınır güvenliği | i. | Η ασφάλεια των συνόρων ενισχύθηκε. | Sınır güvenliği artırıldı. | |
+η αεράμυνα | i aerámina | hava savunması | i. | Η αεράμυνα αναχαίτισε τον πύραυλο. | Hava savunması füzeyi önledi. | |
+το πολεμικό ναυτικό | to polemikó naftikó | deniz kuvvetleri | i. | Το πολεμικό ναυτικό έχει βάση στη Σούδα. | Deniz kuvvetlerinin Suda'da üssü var. | |
+η πολεμική αεροπορία | i polemikí aeroporía | hava kuvvetleri | i. | Η πολεμική αεροπορία έσβησε φωτιές. | Hava kuvvetleri yangın söndürdü. | |
+η κινητοποίηση | i kinitopíisi | seferberlik, eylem | i. | Η κινητοποίηση των εργαζομένων συνεχίζεται. | Çalışanların eylemi sürüyor. | |
+η αποστράτευση | i apostrátefsi | terhis | i. | Η αποστράτευση έγινε τον Μάρτιο. | Terhis martta oldu. | |
+## Hukuk ve Devlet
+το κράτος δικαίου | to krátos dikéu | hukuk devleti | i. | Το κράτος δικαίου προστατεύει τους πολίτες. | Hukuk devleti vatandaşları korur. | |
+η διάκριση των εξουσιών | i diákrisi ton eksusión | kuvvetler ayrılığı | i. | Η διάκριση των εξουσιών είναι θεμέλιο της δημοκρατίας. | Kuvvetler ayrılığı demokrasinin temelidir. | |
+η νομοθετική εξουσία | i nomothetikí eksusía | yasama | i. | Η νομοθετική εξουσία ανήκει στη Βουλή. | Yasama yetkisi Meclis'e aittir. | |
+η εκτελεστική εξουσία | i ektelestikí eksusía | yürütme | i. | Η εκτελεστική εξουσία ασκείται από την κυβέρνηση. | Yürütme yetkisi hükümet tarafından kullanılır. | |
+η δικαστική εξουσία | i dikastikí eksusía | yargı | i. | Η δικαστική εξουσία είναι ανεξάρτητη. | Yargı bağımsızdır. | |
+το Συμβούλιο της Επικρατείας | to simvúlio tis epikratías | Danıştay | i. | Το Συμβούλιο της Επικρατείας ακύρωσε την απόφαση. | Danıştay kararı iptal etti. | |
+ο Άρειος Πάγος | o ários págos | Yargıtay | i. | Ο Άρειος Πάγος έκρινε υπέρ του εργαζομένου. | Yargıtay çalışan lehine karar verdi. | |
+η συνταγματικότητα | i sindagmatikótita | anayasaya uygunluk | i. | Η συνταγματικότητα του νόμου ελέγχθηκε. | Yasanın anayasaya uygunluğu denetlendi. | |
+η αναθεώρηση του συντάγματος | i anatheórisi tu sindágmatos | anayasa değişikliği | i. | Η αναθεώρηση του συντάγματος χρειάζεται δύο Βουλές. | Anayasa değişikliği iki meclis gerektiriyor. | |
+η ασυλία | i asilía | dokunulmazlık | i. | Η ασυλία του βουλευτή άρθηκε. | Milletvekilinin dokunulmazlığı kaldırıldı. | |
+η άρση | i ársi | kaldırılma | i. | Η άρση των μέτρων έγινε τον Μάιο. | Tedbirlerin kaldırılması mayısta yapıldı. | |
+το διάταγμα | to diátagma | kararname | i. | Το διάταγμα υπογράφηκε από τον πρόεδρο. | Kararname cumhurbaşkanınca imzalandı. | |
+η πράξη νομοθετικού περιεχομένου | i práksi nomothetikú periehoménu | kanun hükmünde kararname | i. | Η πράξη νομοθετικού περιεχομένου κυρώθηκε από τη Βουλή. | KHK Meclis tarafından onaylandı. | |
+ο Συνήγορος του Πολίτη | o sinígoros tu políti | Kamu Denetçisi | i. | Ο Συνήγορος του Πολίτη δέχεται καταγγελίες. | Kamu Denetçisi şikâyet kabul ediyor. | |
+η αποκέντρωση | i apokéndrosi | yerinden yönetim | i. | Η αποκέντρωση δίνει δύναμη στους δήμους. | Yerinden yönetim belediyelere güç veriyor. | |
+## Edebiyat C1
+η κορύφωση | i korífosi | doruk noktası | i. | Η κορύφωση της ιστορίας έρχεται στο τρίτο μέρος. | Hikâyenin doruk noktası üçüncü bölümde geliyor. | |
+ο εσωτερικός μονόλογος | o esoterikós monólogos | iç monolog | i. | Ο εσωτερικός μονόλογος αποκαλύπτει τις σκέψεις. | İç monolog düşünceleri ortaya koyuyor. | |
+η αναδρομή | i anadromí | geriye dönüş | i. | Η αναδρομή στο παρελθόν εξηγεί τα γεγονότα. | Geçmişe dönüş olayları açıklıyor. | |
+το λογοτεχνικό είδος | to logotehnikó ídos | edebî tür | i. | Το λογοτεχνικό είδος του διηγήματος είναι δημοφιλές. | Öykü edebî türü popüler. | |
+η νουβέλα | i nuvéla | uzun öykü, novella | i. | Η νουβέλα διαβάζεται σε μία μέρα. | Novella bir günde okunur. | |
+ο στίχος | o stíhos | dize | i. | Ο στίχος του Σεφέρη είναι γνωστός. | Seferis'in dizesi bilinir. | |
+η ομοιοκαταληξία | i omiokataliksía | uyak | i. | Η ομοιοκαταληξία δεν είναι υποχρεωτική. | Uyak zorunlu değil. | |
+η ποιητική συλλογή | i piitikí siloyí | şiir kitabı | i. | Η ποιητική συλλογή βραβεύτηκε. | Şiir kitabı ödül aldı. | |
+το έπος | to épos | destan | i. | Το έπος της Οδύσσειας είναι αθάνατο. | Odysseia destanı ölümsüz. | |
+η ραψωδία | i rapsodía | rapsodi (destan bölümü) | i. | Η ραψωδία ζ περιγράφει τη Ναυσικά. | Zeta rapsodisi Nausikaa'yı anlatır. | |
+η μυθοπλασία | i mithoplasía | kurmaca | i. | Η μυθοπλασία αναμειγνύεται με την ιστορία. | Kurmaca tarihle karışıyor. | |
+η αυτοβιογραφία | i aftoviografía | otobiyografi | i. | Η αυτοβιογραφία του έγινε μπεστ σέλερ. | Otobiyografisi çok satan oldu. | |
+η βιογραφία | i viografía | biyografi | i. | Η βιογραφία του Καβάφη κυκλοφόρησε. | Kavafis'in biyografisi yayımlandı. | |
+το απομνημόνευμα | to apomnimónevma | anı | i. | Το απομνημόνευμα του στρατηγού είναι πηγή ιστορίας. | Generalin anıları bir tarih kaynağı. | |
+η ελεύθερη στιχουργική | i eléftheri stihuryikí | serbest nazım | i. | Η ελεύθερη στιχουργική κυριαρχεί στη σύγχρονη ποίηση. | Modern şiirde serbest nazım hâkim. | |
+## Bilim Terimleri
+η εξέλιξη των ειδών | i ekséliksi ton idón | türlerin evrimi | i. | Η εξέλιξη των ειδών εξηγήθηκε από τον Δαρβίνο. | Türlerin evrimi Darwin tarafından açıklandı. | |
+η φυσική επιλογή | i fisikí epiloyí | doğal seçilim | i. | Η φυσική επιλογή ευνοεί τους προσαρμοσμένους. | Doğal seçilim uyum sağlayanları kayırır. | |
+η μετάλλαξη | i metálaksi | mutasyon | i. | Η μετάλλαξη του ιού ανησυχεί τους επιστήμονες. | Virüsün mutasyonu bilim insanlarını endişelendiriyor. | |
+το χρωμόσωμα | to hromósoma | kromozom | i. | Το χρωμόσωμα περιέχει γονίδια. | Kromozom gen içerir. | |
+η κληρονομικότητα | i klironomikótita | kalıtım | i. | Η κληρονομικότητα παίζει ρόλο στη νόσο. | Kalıtım hastalıkta rol oynuyor. | |
+το ηλεκτρόνιο | to ilektrónio | elektron | i. | Το ηλεκτρόνιο έχει αρνητικό φορτίο. | Elektronun negatif yükü var. | |
+ο πυρήνας | o pirínas | çekirdek | i. | Ο πυρήνας του κυττάρου περιέχει το DNA. | Hücre çekirdeği DNA'yı içerir. | |
+η εντροπία | i endropía | entropi | i. | Η εντροπία αυξάνεται πάντα. | Entropi daima artar. | |
+η σχετικότητα | i shetikótita | görelilik | i. | Η σχετικότητα άλλαξε τη φυσική. | Görelilik fiziği değiştirdi. | |
+ο καταλύτης | o katalítis | katalizör | i. | Ο καταλύτης επιταχύνει την αντίδραση. | Katalizör tepkimeyi hızlandırır. | |
+η φωτοσύνθεση | i fotosínthesi | fotosentez | i. | Η φωτοσύνθεση παράγει οξυγόνο. | Fotosentez oksijen üretir. | |
+ο μεταβολισμός | o metavolizmós | metabolizma | i. | Ο μεταβολισμός επιβραδύνεται με την ηλικία. | Metabolizma yaşla yavaşlar. | |
+το βακτήριο | to vaktírio | bakteri | i. | Το βακτήριο είναι ανθεκτικό στα αντιβιοτικά. | Bakteri antibiyotiklere dirençli. | |
+ο μικροοργανισμός | o mikroorganizmós | mikroorganizma | i. | Ο μικροοργανισμός ζει στο έδαφος. | Mikroorganizma toprakta yaşıyor. | |
+η αντίδραση αλυσίδας | i andídrasi alisídas | zincirleme tepkime | i. | Η αντίδραση αλυσίδας απελευθερώνει ενέργεια. | Zincirleme tepkime enerji açığa çıkarır. | |
+## Kişilik C1
+η ιδιοσυγκρασία | i idiosingrasía | mizaç | i. | Η ιδιοσυγκρασία του είναι εκρηκτική. | Mizacı patlayıcı. | |
+η ιδιορρυθμία | i idiorithmía | tuhaflık, kendine özgülük | i. | Η ιδιορρυθμία του καλλιτέχνη είναι γνωστή. | Sanatçının tuhaflığı bilinir. | |
+ιδιόρρυθμος | idiórithmos | tuhaf, kendine özgü | s. | Ο γείτονας είναι ιδιόρρυθμος. | Komşu tuhaf biri. | |
+εκκεντρικός | ekendrikós | eksantrik | s. | Ο θείος είναι εκκεντρικός. | Amca eksantrik. | |
+εσωστρεφής | esostrefís | içe dönük | s. | Ο εσωστρεφής φοιτητής μιλάει λίγο. | İçe dönük öğrenci az konuşuyor. | | εξωστρεφής
+εξωστρεφής | eksostrefís | dışa dönük | s. | Ο εξωστρεφής πωλητής έχει πολλούς πελάτες. | Dışa dönük satıcının çok müşterisi var. | | εσωστρεφής
+μεγαλομανής | megalomanís | megaloman | s. | Ο δικτάτορας ήταν μεγαλομανής. | Diktatör megalomandı. | |
+ευθύς | efthís | dürüst, dolaysız | s. | Ο ευθύς άνθρωπος λέει την αλήθεια. | Dolaysız insan doğruyu söyler. | |
+επιπόλαιος | epipóleos | düşüncesiz, hafifmeşrep | s. | Ο επιπόλαιος οδηγός προκάλεσε ατύχημα. | Düşüncesiz sürücü kazaya yol açtı. | |
+μεθοδικός | methodikós | yöntemli | s. | Ο μεθοδικός ερευνητής δεν βιάζεται. | Yöntemli araştırmacı acele etmez. | |
+παρορμητικός | parormitikós | dürtüsel | s. | Ο παρορμητικός αγοραστής ξοδεύει πολλά. | Dürtüsel alıcı çok harcıyor. | |
+αναποφάσιστος | anapofásistos | kararsız | s. | Ο αναποφάσιστος ψηφοφόρος θα κρίνει τις εκλογές. | Kararsız seçmen seçimi belirleyecek. | |
+ριψοκίνδυνος | ripsokíndinos | gözü kara | s. | Ο ριψοκίνδυνος ορειβάτης ανέβηκε χωρίς σχοινί. | Gözü kara dağcı ipsiz tırmandı. | |
+αξιοπρεπής | aksioprepís | onurlu | s. | Ο αξιοπρεπής ηλικιωμένος δεν ζητάει βοήθεια. | Onurlu yaşlı yardım istemiyor. | |
+μεγαλόψυχος | megalópsihos | yüce gönüllü | s. | Ο νικητής ήταν μεγαλόψυχος με τον αντίπαλο. | Galip rakibine karşı yüce gönüllüydü. | |
+## Ekonomi Fiilleri
+αποσβένω | apozvéno | amorti etmek | f. | Αποσβένω την επένδυση σε τρία χρόνια. | Yatırımı üç yılda amorti ediyorum. | |
+ρευστοποιώ | revstopió | nakde çevirmek | f. | Ρευστοποιώ τις μετοχές μου. | Hisselerimi nakde çeviriyorum. | |
+σπαταλώ | spataló | israf etmek | f. | Δεν σπαταλώ τον χρόνο μου. | Zamanımı israf etmem. | |
+χρεώνομαι | hreónome | borçlanmak | f. | Χρεώνομαι για να αγοράσω σπίτι. | Ev almak için borçlanıyorum. | |
+αποπληρώνω | apopliróno | geri ödemek | f. | Αποπληρώνω το στεγαστικό δάνειο. | Konut kredisini geri ödüyorum. | |
+συμψηφίζω | simpsifízo | mahsup etmek | f. | Συμψηφίζω τον φόρο με την επιστροφή. | Vergiyi iadeyle mahsup ediyorum. | |
+υπερχρεώνομαι | iperhreónome | aşırı borçlanmak | f. | Δεν θέλω να υπερχρεώνομαι. | Aşırı borçlanmak istemiyorum. | |
+κερδοσκοπώ | kerdoskopó | spekülasyon yapmak | f. | Δεν κερδοσκοπώ με τα ακίνητα. | Emlakla spekülasyon yapmam. | |
+αναπροσαρμόζω | anaprosarmózo | yeniden ayarlamak | f. | Αναπροσαρμόζω τις τιμές κάθε χρόνο. | Fiyatları her yıl yeniden ayarlıyorum. | |
+τιμολογώ | timologó | faturalamak, fiyatlandırmak | f. | Τιμολογώ τις υπηρεσίες μου ανά ώρα. | Hizmetlerimi saat başı fiyatlandırıyorum. | |
+φοροδιαφεύγω | forodiafévgo | vergi kaçırmak | f. | Δεν φοροδιαφεύγω ποτέ. | Asla vergi kaçırmam. | |
+ενοικιάζω | enikiázo | kiralamak | f. | Ενοικιάζω το εξοχικό το καλοκαίρι. | Yazlığı yazın kiraya veriyorum. | |
+δαπανώ | dapanó | harcamak (resmî) | f. | Δαπανώ το μισό εισόδημα στο ενοίκιο. | Gelirin yarısını kiraya harcıyorum. | |
+εκταμιεύω | ektamiévo | ödeme yapmak (fon) | f. | Ως τράπεζα εκταμιεύω το δάνειο σε δόσεις. | Banka olarak krediyi taksitlerle ödüyorum. | |
+συνεισφέρω | sinisféro | katkıda bulunmak | f. | Συνεισφέρω στο ταμείο του συλλόγου. | Derneğin kasasına katkıda bulunuyorum. | |
+## Din ve Mitoloji
+ο θρύλος | o thrílos | efsane | i. | Ο θρύλος λέει ότι το κάστρο έχει θησαυρό. | Efsane kalede hazine olduğunu söylüyor. | |
+ο ημίθεος | o imítheos | yarı tanrı | i. | Ο ημίθεος Ηρακλής έκανε δώδεκα άθλους. | Yarı tanrı Herakles on iki görev başardı. | |
+το μαντείο | to mandío | kehanet merkezi | i. | Το μαντείο των Δελφών ήταν διάσημο. | Delfi kahinliği ünlüydü. | |
+ο χρησμός | o hrizmós | kehanet | i. | Ο χρησμός ήταν διφορούμενος. | Kehanet iki anlamlıydı. | |
+η θυσία | i thisía | kurban, fedakârlık | i. | Η θυσία της μητέρας ήταν μεγάλη. | Annenin fedakârlığı büyüktü. | |
+η λατρεία | i latría | tapınma | i. | Η λατρεία των θεών γινόταν στους ναούς. | Tanrılara tapınma tapınaklarda yapılırdı. | |
+ο ιερέας | o ieréas | rahip | i. | Ο ιερέας ευλόγησε το νέο σπίτι. | Rahip yeni evi kutsadı. | |
+η αίρεση | i éresi | sapkınlık, mezhep | i. | Η αίρεση καταδικάστηκε από τη σύνοδο. | Sapkınlık konsil tarafından kınandı. | |
+η μονή | i moní | manastır | i. | Η μονή είναι χτισμένη στον βράχο. | Manastır kayanın üstüne inşa edilmiş. | |
+το προσκυνητάρι | to proskinitári | yol kenarı küçük şapel | i. | Το προσκυνητάρι στη στροφή θυμίζει ένα ατύχημα. | Virajdaki küçük şapel bir kazayı hatırlatıyor. | |
+η αγιοποίηση | i ayiopíisi | aziz ilan etme | i. | Η αγιοποίηση του μοναχού έγινε φέτος. | Keşişin aziz ilan edilmesi bu yıl oldu. | |
+ο Δωδεκάθεος | o dodekátheos | On İki Olimposlu | i. | Ο Δωδεκάθεος κατοικούσε στον Όλυμπο. | On İki Olimposlu Olimpos'ta yaşardı. | |
+η νύμφη | i nímfi | peri, gelin | i. | Η νύμφη ζούσε στο δάσος. | Peri ormanda yaşardı. | |
+ο τιτάνας | o titánas | titan | i. | Ο τιτάνας Άτλαντας κρατάει τον ουρανό. | Titan Atlas gökyüzünü taşıyor. | |
+το θαύμα | to thávma | mucize | i. | Το θαύμα έγινε τη νύχτα της Ανάστασης. | Mucize Paskalya gecesi oldu. | |

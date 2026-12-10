@@ -1,0 +1,192 @@
+## Edebî Fiiller C2-1
+εκθειάζω | ekthiázo | göklere çıkarmak | f. | Εκθειάζω την ομορφιά του τοπίου. | Manzaranın güzelliğini göklere çıkarıyorum. | |
+εξυμνώ | eksimnó | yüceltmek | f. | Εξυμνώ τη γενναιότητα των ηρώων. | Kahramanların yiğitliğini yüceltiyorum. | |
+απαξιώνω | apaksióno | değersizleştirmek | f. | Δεν απαξιώνω τη γνώμη κανενός. | Kimsenin görüşünü küçümsemem. | |
+διασύρω | diasíro | rezil etmek, karalamak | f. | Δεν διασύρω τους αντιπάλους μου δημόσια. | Rakiplerimi alenen karalamam. | |
+λοιδορώ | lidoró | alaya almak | f. | Δεν λοιδορώ τις πεποιθήσεις των άλλων. | Başkalarının inançlarıyla alay etmem. | |
+χλευάζω | hlevázo | dalga geçmek | f. | Δεν χλευάζω κανέναν για την εμφάνισή του. | Kimseyle görünüşü için dalga geçmem. | |
+επιδοκιμάζω | epidokimázo | tasvip etmek | f. | Επιδοκιμάζω την πρωτοβουλία των μαθητών. | Öğrencilerin girişimini tasvip ediyorum. | | αποδοκιμάζω
+αποδοκιμάζω | apodokimázo | yuhalamak, tasvip etmemek | f. | Αποδοκιμάζω τη βία στα γήπεδα. | Statlardaki şiddeti tasvip etmiyorum. | | επιδοκιμάζω
+νουθετώ | nuthetó | öğüt vermek | f. | Νουθετώ τον νεότερο αδελφό μου. | Küçük kardeşime öğüt veriyorum. | |
+επιπλήττω | epiplítto | azarlamak | f. | Επιπλήττω τον υπάλληλο για την αμέλεια. | Memuru ihmali için azarlıyorum. | |
+μέμφομαι | mémfome | kınamak, suçlamak | f. | Δεν μέμφομαι κανέναν για την αποτυχία. | Başarısızlık için kimseyi suçlamam. | |
+ψέγω | pségo | ayıplamak | f. | Δεν ψέγω όσους φοβούνται. | Korkanları ayıplamam. | |
+υποθάλπω | ipothálpo | gizlice beslemek, kışkırtmak | f. | Δεν υποθάλπω το μίσος. | Nefreti beslemem. | |
+ενστερνίζομαι | ensternízome | benimsemek | f. | Ενστερνίζομαι τις αξίες της δημοκρατίας. | Demokrasinin değerlerini benimsiyorum. | |
+ασπάζομαι | aspázome | benimsemek, öpmek | f. | Ασπάζομαι την άποψη του εισηγητή. | Raportörün görüşünü benimsiyorum. | |
+## Soyut İsimler C2-1
+η ματαιότητα | i mateótita | beyhudelik | i. | Η ματαιότητα της προσπάθειας ήταν φανερή. | Çabanın beyhudeliği açıktı. | |
+η εφημερότητα | i efimerótita | geçicilik | i. | Η εφημερότητα της δόξας διδάσκει ταπεινότητα. | Şanın geçiciliği alçakgönüllülük öğretir. | |
+η αιωνιότητα | i eonótita | sonsuzluk | i. | Η αιωνιότητα τρομάζει τον άνθρωπο. | Sonsuzluk insanı korkutur. | |
+η θνητότητα | i thnitótita | ölümlülük | i. | Η θνητότητα είναι θέμα της ποίησης. | Ölümlülük şiirin konusudur. | |
+η υπαρξιακή αγωνία | i iparksiakí agonía | varoluşsal kaygı | i. | Η υπαρξιακή αγωνία διαπερνά το έργο. | Varoluşsal kaygı eseri baştan sona kat ediyor. | |
+η αλλοτρίωση | i alotríosi | yabancılaşma | i. | Η αλλοτρίωση του εργάτη περιγράφεται από τον Μαρξ. | İşçinin yabancılaşmasını Marx anlatır. | |
+η αποξένωση | i apoksénosi | uzaklaşma, yabancılaşma | i. | Η αποξένωση από την οικογένεια τον πόνεσε. | Aileden uzaklaşmak onu incitti. | |
+η αποστασιοποίηση | i apostasiopíisi | mesafe koyma | i. | Η αποστασιοποίηση του κόμματος από τις δηλώσεις ήταν άμεση. | Partinin açıklamalara mesafe koyması anlıktı. | |
+η απομυθοποίηση | i apomithopíisi | mitten arındırma | i. | Η απομυθοποίηση των ηρώων είναι τάση της εποχής. | Kahramanların efsaneden arındırılması çağın eğilimi. | |
+η εξιδανίκευση | i eksidaníkefsi | idealleştirme | i. | Η εξιδανίκευση του παρελθόντος είναι παγίδα. | Geçmişi idealleştirmek bir tuzaktır. | |
+η θεοποίηση | i theopíisi | tanrılaştırma | i. | Η θεοποίηση του χρήματος χαρακτηρίζει την εποχή. | Paranın tanrılaştırılması çağı karakterize ediyor. | |
+η παρακμή | i parakmí | çöküş, gerileme | i. | Η παρακμή της αυτοκρατορίας κράτησε αιώνες. | İmparatorluğun çöküşü yüzyıllar sürdü. | |
+η ακμή | i akmí | doruk, altın çağ | i. | Η ακμή της Αθήνας ήταν τον 5ο αιώνα. | Atina'nın altın çağı MÖ 5. yüzyıldı. | |
+η αναβίωση | i anavíosi | yeniden canlanma | i. | Η αναβίωση του εθίμου έφερε κόσμο. | Geleneğin yeniden canlanması kalabalık getirdi. | |
+η μεταμόρφωση | i metamórfosi | dönüşüm, başkalaşım | i. | Η μεταμόρφωση της πόλης είναι εντυπωσιακή. | Şehrin dönüşümü etkileyici. | |
+## Edebî Sıfatlar C2-1
+ανεκδιήγητος | anekdiíyitos | tarifsiz, akıl almaz (olumsuz) | s. | Ο ανεκδιήγητος υπουργός έκανε νέα γκάφα. | Akıl almaz bakan yeni bir gaf yaptı. | |
+ακατονόμαστος | akatonómastos | adı anılmaz | s. | Ο ακατονόμαστος φόβος τον κυρίευσε. | Adı konmaz bir korku onu sardı. | |
+αλησμόνητος | alizmónitos | unutulmaz | s. | Ο αλησμόνητος δάσκαλος έφυγε. | Unutulmaz öğretmen aramızdan ayrıldı. | |
+αξεπέραστος | aksepérastos | aşılamaz | s. | Ο αξεπέραστος ηθοποιός τιμήθηκε. | Eşsiz oyuncu onurlandırıldı. | |
+απερίγραπτος | aperígraptos | tarif edilemez | s. | Ο ενθουσιασμός ήταν απερίγραπτος. | Coşku tarif edilemezdi. | |
+αλλόκοτος | alókotos | tuhaf, garip | s. | Ο αλλόκοτος επισκέπτης μας ανησύχησε. | Tuhaf ziyaretçi bizi tedirgin etti. | |
+απόκοσμος | apókozmos | dünya dışı, ürkütücü | s. | Ο απόκοσμος ήχος ακούστηκε τη νύχτα. | Ürkütücü ses gece duyuldu. | |
+μακάβριος | makávrios | ürkünç, ölümle ilgili | s. | Ο μακάβριος χορός είναι θέμα μεσαιωνικό. | Ölüm dansı ortaçağ temasıdır. | |
+νοσηρός | nosirós | marazi, hastalıklı | s. | Ο νοσηρός ζήλος του τον κατέστρεψε. | Hastalıklı kıskançlığı onu mahvetti. | |
+ειδυλλιακός | idiliakós | pastoral, cennet gibi | s. | Ο ειδυλλιακός κόλπος μοιάζει με πίνακα. | Cennet gibi koy bir tabloya benziyor. | |
+μεγαλειώδης | megaliódis | görkemli | s. | Ο μεγαλειώδης ναός δεσπόζει στον λόφο. | Görkemli tapınak tepeye hâkim. | |
+επιβλητικός | epivlitikós | heybetli | s. | Ο επιβλητικός πύργος φαίνεται από μακριά. | Heybetli kule uzaktan görünüyor. | |
+ευτελής | eftelís | değersiz, bayağı | s. | Ο ευτελής λόγος του προκάλεσε οργή. | Bayağı sözleri öfkeye yol açtı. | |
+χυδαίος | hidéos | kaba, adi | s. | Ο χυδαίος τρόπος του μας σόκαρε. | Kaba tavrı bizi şoke etti. | |
+εκλεπτυσμένος | ekleptizménos | rafine, zarif | s. | Ο εκλεπτυσμένος γευσιγνώστης κατάλαβε τη διαφορά. | Rafine tadımcı farkı anladı. | |
+## Resmî Yazışma
+η αλληλογραφία | i alilografía | yazışma | i. | Η αλληλογραφία των δύο ποιητών εκδόθηκε. | İki şairin yazışmaları yayımlandı. | |
+το υπηρεσιακό σημείωμα | to ipiresiakó simíoma | iç yazı, not | i. | Το υπηρεσιακό σημείωμα κυκλοφόρησε σε όλους. | İç yazı herkese dağıtıldı. | |
+το διαβιβαστικό | to diavivastikó | üst yazı | i. | Το διαβιβαστικό συνοδεύει τα έγγραφα. | Üst yazı belgelere eşlik ediyor. | |
+ο αποδέκτης | o apodéktis | alıcı (yazı) | i. | Ο αποδέκτης του εγγράφου είναι το υπουργείο. | Belgenin alıcısı bakanlık. | |
+ο αποστολέας | o apostoléas | gönderen | i. | Ο αποστολέας δεν έγραψε διεύθυνση. | Gönderen adres yazmamış. | |
+η κοινοποίηση | i kinopíisi | bilgi (yazı), tebliğ | i. | Η κοινοποίηση της απόφασης έγινε με δικαστικό επιμελητή. | Kararın tebliği icra memuruyla yapıldı. | |
+ο δικαστικός επιμελητής | o dikastikós epimelitís | icra memuru, mübaşir | i. | Ο δικαστικός επιμελητής επέδωσε την κλήση. | İcra memuru celpnameyi tebliğ etti. | |
+το έγγραφο | to éngrafo | belge | i. | Το έγγραφο φέρει σφραγίδα. | Belge mühür taşıyor. | |
+το συνημμένο | to sinimméno | ek (belge) | i. | Το συνημμένο περιέχει τα στοιχεία. | Ek verileri içeriyor. | |
+η προσφώνηση | i prosfónisi | hitap | i. | Η προσφώνηση της επιστολής ήταν «Αξιότιμε κύριε». | Mektubun hitabı «Sayın Bay» idi. | |
+η ερώτηση βουλευτή | i erótisi vuleftí | soru önergesi | i. | Η ερώτηση βουλευτή κατατέθηκε χθες. | Soru önergesi dün verildi. | |
+η εξουσιοδότηση | i eksusiodótisi | yetki belgesi | i. | Η εξουσιοδότηση πρέπει να έχει θεώρηση. | Yetki belgesinin onaylı olması gerekiyor. | |
+η παραλαβή | i paralaví | teslim alma | i. | Η παραλαβή του εγγράφου βεβαιώθηκε. | Belgenin teslim alındığı onaylandı. | |
+το αποδεικτικό επίδοσης | to apodiktikó epídosis | tebliğ mazbatası | i. | Το αποδεικτικό επίδοσης υπογράφηκε από τον παραλήπτη. | Tebliğ mazbatası alıcı tarafından imzalandı. | |
+ο παραλήπτης | o paralíptis | alıcı | i. | Ο παραλήπτης απουσίαζε. | Alıcı yoktu. | |
+## Kader ve Varoluş
+η μοίρα | i míra | kader | i. | Η μοίρα του ήρωα ήταν τραγική. | Kahramanın kaderi trajikti. | |
+το πεπρωμένο | to peproméno | yazgı | i. | Το πεπρωμένο φυγείν αδύνατον. | Yazgıdan kaçılmaz. | |
+η τύχη | i tíhi | şans, kader | i. | Η τύχη ήταν με το μέρος μας. | Şans bizden yanaydı. | |
+η ατυχία | i atihía | şanssızlık | i. | Η ατυχία τον κυνηγάει. | Şanssızlık onu kovalıyor. | |
+η συγκυρία | i singiría | konjonktür, rastlantı | i. | Η συγκυρία ήταν ευνοϊκή. | Koşullar elverişliydi. | |
+η σύμπτωση | i símbtosi | tesadüf | i. | Η σύμπτωση ήταν απίστευτη. | Tesadüf inanılmazdı. | |
+η ύβρις | i ívris | kibir (hybris) | i. | Η ύβρις τιμωρείται από τη νέμεση. | Kibir intikam tanrıçası tarafından cezalandırılır. | |
+η νέμεσις | i némesis | ilahi adalet | i. | Η νέμεσις ήρθε αργά αλλά ήρθε. | İlahi adalet geç de olsa geldi. | |
+η κάθαρση | i kátharsi | arınma, katarsis | i. | Η κάθαρση έρχεται στο τέλος της τραγωδίας. | Arınma trajedinin sonunda gelir. | |
+η λύτρωση | i lítrosi | kurtuluş | i. | Η λύτρωση ήρθε με τον θάνατο. | Kurtuluş ölümle geldi. | |
+η εξιλέωση | i eksiléosi | kefaret | i. | Η εξιλέωση για το έγκλημα ήταν αδύνατη. | Suçun kefareti imkânsızdı. | |
+η ενοχή του επιζώντος | i enohí tu epizóndos | hayatta kalan suçluluğu | i. | Η ενοχή του επιζώντος τον βασάνιζε. | Hayatta kalan suçluluğu ona işkence ediyordu. | |
+η μεταθανάτια ζωή | i metathanátia zoí | öteki dünya | i. | Η μεταθανάτια ζωή απασχολεί τις θρησκείες. | Öteki dünya dinlerin ilgi alanında. | |
+το νόημα της ζωής | to nóima tis zoís | hayatın anlamı | i. | Το νόημα της ζωής αναζητείται από αιώνες. | Hayatın anlamı yüzyıllardır aranıyor. | |
+η ματαιοπονία | i mateoponía | boşuna uğraş | i. | Η ματαιοπονία του Σίσυφου είναι σύμβολο. | Sisifos'un boşuna uğraşı bir simge. | |
+## Hitabet Kalıpları
+εν κατακλείδι | en kataklídi | sonuç olarak | zf. | Εν κατακλείδι, η πρόταση είναι βιώσιμη. | Sonuç olarak öneri uygulanabilir. | |
+επί του παρόντος | epí tu paróndos | şu an için | zf. | Επί του παρόντος δεν υπάρχουν νέα. | Şu an için yeni haber yok. | |
+εν πολλοίς | en polís | büyük ölçüde | zf. | Η επιτυχία οφείλεται εν πολλοίς στην τύχη. | Başarı büyük ölçüde şansa bağlı. | |
+εξ ορισμού | eks orizmú | tanımı gereği | zf. | Η δημοκρατία είναι εξ ορισμού πλουραλιστική. | Demokrasi tanımı gereği çoğulcudur. | |
+εκ των πραγμάτων | ek ton pragmáton | olayların gidişatı gereği | zf. | Η λύση επιβάλλεται εκ των πραγμάτων. | Çözüm koşulların zorlamasıyla dayatılıyor. | |
+κατά τεκμήριο | katá tekmírio | karine olarak, genellikle | zf. | Οι νέοι είναι κατά τεκμήριο πιο ευέλικτοι. | Gençler genel kabule göre daha esnek. | |
+κατά κανόνα | katá kanóna | kural olarak | zf. | Κατά κανόνα ξυπνάει νωρίς. | Kural olarak erken kalkar. | |
+εν ονόματι | en onómati | adına | zf. | Εν ονόματι της ελευθερίας έγιναν εγκλήματα. | Özgürlük adına suçlar işlendi. | |
+εν τη γενέσει | en ti yenési | doğmakta olan | zf. | Η κρίση ήταν εν τη γενέσει της. | Kriz henüz doğuş aşamasındaydı. | |
+εκ προοιμίου | ek proimíu | baştan, en başından | zf. | Η προσπάθεια ήταν εκ προοιμίου καταδικασμένη. | Çaba en başından mahkûmdu. | |
+κατά το δοκούν | katá to dokún | keyfince | zf. | Ενεργεί κατά το δοκούν. | Keyfince davranıyor. | |
+κατά τα λεγόμενα | katá ta legómena | söylenenlere göre | zf. | Κατά τα λεγόμενα, θα παραιτηθεί. | Söylenenlere göre istifa edecek. | |
+ως εκ θαύματος | os ek thávmatos | mucize eseri | zf. | Σώθηκε ως εκ θαύματος. | Mucize eseri kurtuldu. | |
+ως είθισται | os íthiste | âdet olduğu üzere | zf. | Ως είθισται, ο πρόεδρος μίλησε πρώτος. | Âdet olduğu üzere başkan ilk konuştu. | |
+άνευ όρων | ánef óron | koşulsuz | zf. | Παραδόθηκαν άνευ όρων. | Koşulsuz teslim oldular. | |
+## Akademik Fiiller C2
+θεμελιώνω | themelióno | temellendirmek | f. | Θεμελιώνω τη θεωρία σε νέα δεδομένα. | Teoriyi yeni verilere dayandırıyorum. | |
+αποκωδικοποιώ | apokodikopió | deşifre etmek | f. | Αποκωδικοποιώ την αρχαία επιγραφή. | Antik yazıtı deşifre ediyorum. | |
+συσχετίζω | sishetízo | ilişkilendirmek | f. | Συσχετίζω τα δύο φαινόμενα. | İki olguyu ilişkilendiriyorum. | |
+αντιπαραβάλλω | andiparaválo | karşılaştırmak | f. | Αντιπαραβάλλω τα δύο χειρόγραφα. | İki el yazmasını karşılaştırıyorum. | |
+ταυτοποιώ | taftopió | kimliğini belirlemek | f. | Ταυτοποιώ τα ευρήματα με το DNA. | Bulguların kimliğini DNA ile belirliyorum. | |
+προσδιορίζω | prozdiorízo | belirlemek | f. | Προσδιορίζω τη χρονολογία του αγγείου. | Çömleğin tarihini belirliyorum. | |
+χρονολογώ | hronologó | tarihlendirmek | f. | Χρονολογώ το κείμενο στον 12ο αιώνα. | Metni 12. yüzyıla tarihlendiriyorum. | |
+επαληθεύω | epalithévo | doğrulamak | f. | Επαληθεύω τα αποτελέσματα. | Sonuçları doğruluyorum. | |
+γενικεύω | yenikévo | genellemek | f. | Δεν γενικεύω από μία περίπτωση. | Tek bir vakadan genelleme yapmam. | |
+εννοιολογώ | enioloyó | kavramsallaştırmak | f. | Εννοιολογώ την έννοια της ταυτότητας. | Kimlik kavramını kavramsallaştırıyorum. | |
+οριοθετώ | oriothetó | sınırlarını çizmek | f. | Οριοθετώ το πεδίο της έρευνας. | Araştırmanın alanını sınırlandırıyorum. | |
+αναθεωρώ | anatheoró | revize etmek | f. | Αναθεωρώ τις απόψεις μου μετά τα νέα στοιχεία. | Yeni verilerden sonra görüşlerimi gözden geçiriyorum. | |
+αναπαράγω | anaparágo | yeniden üretmek, tekrarlamak | f. | Αναπαράγω το πείραμα στο εργαστήριο. | Deneyi laboratuvarda tekrarlıyorum. | |
+παραμετροποιώ | parametropió | parametrelendirmek | f. | Παραμετροποιώ το μοντέλο. | Modeli parametrelendiriyorum. | |
+ποσοτικοποιώ | posotikopió | nicelleştirmek | f. | Ποσοτικοποιώ τα αποτελέσματα της έρευνας. | Araştırma sonuçlarını nicelleştiriyorum. | |
+## Duygu ve Ruh Hali C2
+η ψυχική οδύνη | i psihikí odíni | ruhsal ıstırap | i. | Η ψυχική οδύνη δεν φαίνεται. | Ruhsal ıstırap görünmez. | |
+η ανία | i anía | can sıkıntısı | i. | Η ανία της επαρχίας τον έπνιγε. | Taşranın can sıkıntısı onu boğuyordu. | |
+η πλήξη | i plíksi | bıkkınlık | i. | Η πλήξη της Κυριακής είναι γνωστή. | Pazar bıkkınlığı bilinir. | |
+η ραθυμία | i rathimía | uyuşukluk | i. | Η ραθυμία του καλοκαιριού μάς κυρίευσε. | Yazın uyuşukluğu bizi sardı. | |
+η νωθρότητα | i nothrótita | tembellik, ağırlık | i. | Η νωθρότητα του κρατικού μηχανισμού είναι γνωστή. | Devlet mekanizmasının ağırlığı bilinir. | |
+η οίηση | i íisi | kibir, kendini beğenme | i. | Η οίηση τον τύφλωσε. | Kibir onu kör etti. | |
+η έπαρση | i éparsi | kibir, böbürlenme | i. | Η έπαρση του νικητή ενόχλησε. | Galibin kibri rahatsız etti. | |
+η μεγαλαυχία | i megalafhía | övünme | i. | Η μεγαλαυχία του στρατηγού διαψεύστηκε. | Generalin övünmesi boşa çıktı. | |
+η φιλαυτία | i filaftía | bencillik, kendini sevme | i. | Η φιλαυτία τον απομάκρυνε από τους φίλους. | Bencilliği onu arkadaşlarından uzaklaştırdı. | |
+η ευθιξία | i efthiksía | alınganlık | i. | Η ευθιξία του κάνει τη συζήτηση δύσκολη. | Alınganlığı konuşmayı zorlaştırıyor. | |
+η ευερεθιστότητα | i everethistótita | sinirlilik | i. | Η ευερεθιστότητα είναι σύμπτωμα κούρασης. | Sinirlilik yorgunluk belirtisi. | |
+η αγαλλίαση | i agalíasi | coşkulu sevinç | i. | Η αγαλλίαση του πλήθους ήταν μεγάλη. | Kalabalığın coşkulu sevinci büyüktü. | |
+η γαλήνη | i galíni | huzur, dinginlik | i. | Η γαλήνη της θάλασσας με ηρεμεί. | Denizin dinginliği beni sakinleştiriyor. | |
+η ψυχραιμία | i psihremía | soğukkanlılık | i. | Η ψυχραιμία του πιλότου έσωσε τους επιβάτες. | Pilotun soğukkanlılığı yolcuları kurtardı. | |
+η εγκαρτέρηση | i engartérisi | sabırla katlanma | i. | Η εγκαρτέρηση της μάνας ήταν παράδειγμα. | Annenin sabırla katlanması örnekti. | |
+## Ekonomi C2
+ο στασιμοπληθωρισμός | o stasimoplithorizmós | stagflasyon | i. | Ο στασιμοπληθωρισμός πλήττει την Ευρώπη. | Stagflasyon Avrupa'yı vuruyor. | |
+η νομισματική ένωση | i nomizmatikí énosi | para birliği | i. | Η νομισματική ένωση απαιτεί πειθαρχία. | Para birliği disiplin gerektirir. | |
+η υποτίμηση | i ipotímisi | devalüasyon | i. | Η υποτίμηση της δραχμής έγινε το 1983. | Drahminin devalüasyonu 1983'te yapıldı. | |
+η ανατίμηση | i anatímisi | değer artışı, zam | i. | Η ανατίμηση των τροφίμων συνεχίζεται. | Gıda zamları sürüyor. | |
+η συναλλαγματική ισοτιμία | i sinalagmatikí isotimía | döviz kuru | i. | Η συναλλαγματική ισοτιμία άλλαξε. | Döviz kuru değişti. | |
+το συνάλλαγμα | to sinálagma | döviz | i. | Το συνάλλαγμα από τον τουρισμό είναι ζωτικό. | Turizm dövizi hayati. | |
+η κεφαλαιαγορά | i kefaleagorá | sermaye piyasası | i. | Η κεφαλαιαγορά ανέκαμψε. | Sermaye piyasası toparlandı. | |
+η κεφαλαιοποίηση | i kefaleopíisi | piyasa değeri | i. | Η κεφαλαιοποίηση της εταιρείας ξεπέρασε το δισεκατομμύριο. | Şirketin piyasa değeri milyarı aştı. | |
+η χρηματοπιστωτική κρίση | i hrimatopistotikí krísi | finansal kriz | i. | Η χρηματοπιστωτική κρίση ξεκίνησε το 2008. | Finansal kriz 2008'de başladı. | |
+η φούσκα | i fúska | balon (ekonomi), kabarcık | i. | Η φούσκα των ακινήτων έσκασε. | Emlak balonu patladı. | |
+η ανακεφαλαιοποίηση | i anakefaleopíisi | yeniden sermayelendirme | i. | Η ανακεφαλαιοποίηση των τραπεζών κόστισε δισεκατομμύρια. | Bankaların yeniden sermayelendirilmesi milyarlara mal oldu. | |
+το κούρεμα | to kúrema | borç silme, saç kesimi | i. | Το κούρεμα του χρέους μείωσε το βάρος. | Borç silme yükü azalttı. | |
+η αποεπένδυση | i apoepéndisi | yatırımın geri çekilmesi | i. | Η αποεπένδυση από τη βιομηχανία ήταν μαζική. | Sanayiden yatırımın çekilmesi kitleseldi. | |
+η αποπληρωμή | i apopliromí | geri ödeme | i. | Η αποπληρωμή του δανείου ολοκληρώθηκε. | Kredinin geri ödemesi tamamlandı. | |
+η απόκλιση | i apóklisi | sapma | i. | Η απόκλιση από τον στόχο ήταν μικρή. | Hedeften sapma küçüktü. | |
+## Hukuk C2
+η δικονομία | i dikonomía | usul hukuku | i. | Η δικονομία ορίζει τις προθεσμίες. | Usul hukuku süreleri belirler. | |
+η ουσιαστική διάταξη | i usiastikí diátaksi | maddi hüküm | i. | Η ουσιαστική διάταξη εφαρμόζεται άμεσα. | Maddi hüküm doğrudan uygulanır. | |
+το νομικό κενό | to nomikó kenó | yasal boşluk | i. | Το νομικό κενό επιτρέπει καταχρήσεις. | Yasal boşluk suistimallere izin veriyor. | |
+η κατάχρηση | i katáhrisi | suistimal, kötüye kullanma | i. | Η κατάχρηση εξουσίας είναι αδίκημα. | Görevi kötüye kullanma suçtur. | |
+η απιστία | i apistía | güveni kötüye kullanma, sadakatsizlik | i. | Η απιστία στην υπηρεσία τιμωρείται αυστηρά. | Görevde güveni kötüye kullanma ağır cezalandırılır. | |
+η υπεξαίρεση | i ipeksérisi | zimmete geçirme | i. | Η υπεξαίρεση χρημάτων αποκαλύφθηκε. | Para zimmete geçirme ortaya çıktı. | |
+η νομιμοποίηση εσόδων | i nomimopíisi esódon | kara para aklama | i. | Η νομιμοποίηση εσόδων από εγκληματικές δραστηριότητες διώκεται. | Suç gelirlerinin aklanması kovuşturuluyor. | |
+η δωροληψία | i dorolipsía | rüşvet alma | i. | Η δωροληψία του υπαλλήλου αποδείχθηκε. | Memurun rüşvet aldığı kanıtlandı. | |
+η ψευδορκία | i psevdorkía | yalan yere yemin | i. | Η ψευδορκία είναι κακούργημα. | Yalan yere yemin ağır suçtur. | |
+το κακούργημα | to kakúrgima | ağır suç | i. | Το κακούργημα δικάζεται από μικτό ορκωτό. | Ağır suç karma jürili mahkemede görülür. | |
+το πλημμέλημα | to plimélima | hafif suç | i. | Το πλημμέλημα τιμωρείται με φυλάκιση ως πέντε έτη. | Hafif suç beş yıla kadar hapisle cezalandırılır. | |
+η ποινική δίωξη | i pinikí díoksi | cezai kovuşturma | i. | Η ποινική δίωξη ασκήθηκε σε βάρος του. | Hakkında cezai kovuşturma başlatıldı. | |
+το ένδικο μέσο | to éndiko méso | kanun yolu | i. | Το ένδικο μέσο ασκήθηκε εμπρόθεσμα. | Kanun yoluna süresinde başvuruldu. | |
+η ελαφρυντική περίσταση | i elafrindikí perístasi | hafifletici sebep | i. | Η ελαφρυντική περίσταση μείωσε την ποινή. | Hafifletici sebep cezayı azalttı. | |
+η αναστολή εκτέλεσης | i anastolí ektélesis | yürütmeyi durdurma | i. | Η αναστολή εκτέλεσης χορηγήθηκε. | Yürütmeyi durdurma kararı verildi. | |
+## Doğa ve Manzara C2
+το λυκόφως | to likófos | alacakaranlık | i. | Το λυκόφως βάφει τον ουρανό μωβ. | Alacakaranlık gökyüzünü mora boyuyor. | |
+το λυκαυγές | to likavyés | şafak sökümü | i. | Το λυκαυγές μας βρήκε στον δρόμο. | Şafak bizi yolda buldu. | |
+η αυγή | i avyí | şafak | i. | Η αυγή στο Αιγαίο είναι μαγική. | Ege'de şafak büyülü. | |
+το σούρουπο | to súrupo | akşam karanlığı | i. | Το σούρουπο ανάβουν τα φανάρια. | Akşam karanlığında fenerler yanıyor. | |
+η νηνεμία | i ninemía | rüzgârsızlık | i. | Η νηνεμία κράτησε τα ιστιοφόρα στο λιμάνι. | Rüzgârsızlık yelkenlileri limanda tuttu. | |
+η μπουνάτσα | i bunátsa | durgun deniz | i. | Η μπουνάτσα κάνει τη θάλασσα καθρέφτη. | Durgunluk denizi ayna gibi yapıyor. | |
+η φουρτούνα | i furtúna | fırtına (deniz) | i. | Η φουρτούνα κράτησε τρεις μέρες. | Deniz fırtınası üç gün sürdü. | |
+ο κυματισμός | o kimatizmós | dalgalanma | i. | Ο κυματισμός είναι ήπιος σήμερα. | Bugün dalgalanma hafif. | |
+το αρμυρίκι | to armiríki | ılgın ağacı | i. | Το αρμυρίκι δίνει σκιά στην παραλία. | Ilgın ağacı plaja gölge veriyor. | |
+το κυπαρίσσι | to kiparísi | servi | i. | Το κυπαρίσσι στέκεται στο νεκροταφείο. | Servi mezarlıkta duruyor. | |
+η πευκόφυτη πλαγιά | i pefkófiti playiá | çamlarla kaplı yamaç | i. | Η πευκόφυτη πλαγιά κατεβαίνει ως τη θάλασσα. | Çamlarla kaplı yamaç denize kadar iniyor. | |
+η λαγκαδιά | i langadiá | dere vadisi | i. | Η λαγκαδιά αντηχεί από τα κουδούνια των κοπαδιών. | Dere vadisi sürü çanlarıyla yankılanıyor. | |
+η αντηλιά | i andiliá | güneş yansıması | i. | Η αντηλιά στη θάλασσα σε τυφλώνει. | Denizdeki güneş yansıması göz alıyor. | |
+το αγιόκλημα | to ayióklima | hanımeli | i. | Το αγιόκλημα μυρίζει τα βράδια. | Hanımeli akşamları kokuyor. | |
+η ανεμοδαρμένη ακτή | i anemodarméni aktí | rüzgârın dövdüğü kıyı | i. | Η ανεμοδαρμένη ακτή δεν έχει δέντρα. | Rüzgârın dövdüğü kıyıda ağaç yok. | |
+## Toplum Eleştirisi
+η καταναλωτική κοινωνία | i katanalotikí kinonía | tüketim toplumu | i. | Η καταναλωτική κοινωνία δημιουργεί ψεύτικες ανάγκες. | Tüketim toplumu sahte ihtiyaçlar yaratır. | |
+ο καταναλωτισμός | o katanalotizmós | tüketimcilik | i. | Ο καταναλωτισμός οδηγεί σε σπατάλη. | Tüketimcilik israfa yol açar. | |
+η ευμάρεια | i evmária | refah | i. | Η ευμάρεια της δεκαετίας κράτησε λίγο. | On yılın refahı kısa sürdü. | |
+η ένδεια | i éndia | yoksunluk, sefalet | i. | Η ένδεια των προσφύγων είναι τραγική. | Mültecilerin yoksunluğu trajik. | |
+η εξαθλίωση | i eksathlíosi | sefalete düşme | i. | Η εξαθλίωση των συνταξιούχων καταγγέλθηκε. | Emeklilerin sefalete düşmesi ihbar edildi. | |
+η χρηματολαγνεία | i hrimatolagnía | para hırsı | i. | Η χρηματολαγνεία καταστρέφει τις αξίες. | Para hırsı değerleri yok ediyor. | |
+η ευζωία | i evzoía | iyi yaşam | i. | Η ευζωία δεν μετριέται μόνο με χρήματα. | İyi yaşam sadece parayla ölçülmez. | |
+η κοινωνική αδικία | i kinonikí adikía | toplumsal adaletsizlik | i. | Η κοινωνική αδικία προκαλεί εξεγέρσεις. | Toplumsal adaletsizlik ayaklanmalara yol açar. | |
+η εξέγερση | i ekséyersi | ayaklanma | i. | Η εξέγερση του Πολυτεχνείου έγινε το 1973. | Politeknik ayaklanması 1973'te oldu. | |
+η χειραφέτηση | i hiraféthisi | özgürleşme | i. | Η χειραφέτηση των γυναικών προχώρησε. | Kadınların özgürleşmesi ilerledi. | |
+η καταπίεση | i katapíesi | baskı, zulüm | i. | Η καταπίεση των μειονοτήτων καταδικάστηκε. | Azınlıklara baskı kınandı. | |
+η υποταγή | i ipotayí | boyun eğme | i. | Η υποταγή δεν είναι λύση. | Boyun eğmek çözüm değil. | |
+ο κομφορμισμός | o komformizmós | uyumculuk | i. | Ο κομφορμισμός πνίγει τη δημιουργικότητα. | Uyumculuk yaratıcılığı boğar. | |
+η μαζική κουλτούρα | i mazikí kultúra | kitle kültürü | i. | Η μαζική κουλτούρα επηρεάζει τα γούστα. | Kitle kültürü zevkleri etkiliyor. | |
+η υποκουλτούρα | i ipokultúra | alt kültür | i. | Η υποκουλτούρα των γηπέδων είναι βίαιη. | Stat alt kültürü şiddet içeriyor. | |

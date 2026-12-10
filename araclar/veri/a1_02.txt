@@ -1,0 +1,208 @@
+## Sıfatlar 2
+μακρύς | makrís | uzun | s. | Ο δρόμος είναι μακρύς. | Yol uzun. | | κοντός
+φαρδύς | fardís | geniş, bol | s. | Ο δρόμος είναι φαρδύς. | Yol geniş. | | στενός
+στενός | stenós | dar | s. | Ο διάδρομος είναι στενός. | Koridor dar. | | φαρδύς
+βαρύς | varís | ağır | s. | Ο σάκος είναι βαρύς. | Çanta ağır. | | ελαφρύς
+ελαφρύς | elafrís | hafif | s. | Ο σάκος είναι ελαφρύς. | Çanta hafif. | | βαρύς
+καθαρός | katharós | temiz | s. | Ο αέρας εδώ είναι καθαρός. | Burada hava temiz. | | βρόμικος
+βρόμικος | vrómikos | kirli | s. | Ο δρόμος είναι βρόμικος. | Sokak kirli. | | καθαρός
+πλούσιος | plúsios | zengin | s. | Ο θείος μου είναι πλούσιος. | Amcam zengin. | | φτωχός
+φτωχός | ftohós | fakir, yoksul | s. | Ο γείτονας είναι φτωχός. | Komşu yoksul. | | πλούσιος
+νέος | néos | genç, yeni | s. | Ο δάσκαλος είναι νέος. | Öğretmen genç. | | ηλικιωμένος
+ηλικιωμένος | ilikioménos | yaşlı | s. | Ο κύριος είναι ηλικιωμένος. | Beyefendi yaşlı. | | νέος
+δυνατός | dinatós | güçlü | s. | Ο αθλητής είναι πολύ δυνατός. | Sporcu çok güçlü. | | αδύναμος
+αδύναμος | adínamos | zayıf, güçsüz | s. | Ο άρρωστος είναι αδύναμος. | Hasta güçsüz. | | δυνατός
+έξυπνος | éksipnos | zeki | s. | Ο μαθητής είναι έξυπνος. | Öğrenci zeki. | |
+αστείος | astíos | komik | s. | Ο φίλος μου είναι πολύ αστείος. | Arkadaşım çok komik. | |
+## Sıfatlar 3
+ήρεμος | íremos | sakin | s. | Ο θείος μου είναι ήρεμος άνθρωπος. | Amcam sakin bir insan. | ήσυχος |
+θορυβώδης | thorivódis | gürültülü | s. | Ο δρόμος είναι θορυβώδης. | Sokak gürültülü. | | ήσυχος
+ευγενικός | evyenikós | kibar | s. | Ο σερβιτόρος είναι ευγενικός. | Garson kibar. | | αγενής
+γλυκός | glikós | tatlı | s. | Ο καφές είναι γλυκός. | Kahve şekerli. | | πικρός
+πικρός | pikrós | acı (tat) | s. | Ο καφές είναι πικρός. | Kahve acı. | | γλυκός
+αλμυρός | almirós | tuzlu | s. | Ο μεζές είναι αλμυρός. | Meze tuzlu. | |
+ξινός | ksinós | ekşi | s. | Ο χυμός είναι λίγο ξινός. | Meyve suyu biraz ekşi. | |
+στεγνός | stegnós | kuru | s. | Ο τοίχος είναι στεγνός. | Duvar kuru. | | βρεγμένος
+βρεγμένος | vregménos | ıslak | s. | Ο σκύλος είναι βρεγμένος. | Köpek ıslak. | | στεγνός
+σκοτεινός | skotinós | karanlık | s. | Ο διάδρομος είναι σκοτεινός. | Koridor karanlık. | | φωτεινός
+φωτεινός | fotinós | aydınlık | s. | Ο χώρος είναι φωτεινός. | Mekân aydınlık. | | σκοτεινός
+άνετος | ánetos | rahat | s. | Ο καναπές είναι άνετος. | Kanepe rahat. | |
+έτοιμος | étimos | hazır | s. | Ο μάγειρας είναι έτοιμος. | Aşçı hazır. | |
+σημαντικός | simandikós | önemli | s. | Ο ρόλος του είναι σημαντικός. | Onun rolü önemli. | |
+ελεύθερος | eléftheros | serbest, boş, özgür | s. | Είσαι ελεύθερος απόψε; | Bu akşam boş musun? | |
+## Sık Kullanılan Zarflar
+πολύ | polí | çok | zf. | Σε ευχαριστώ πολύ. | Çok teşekkür ederim. | | λίγο
+λίγο | lígo | biraz, az | zf. | Περίμενε λίγο, παρακαλώ. | Biraz bekle lütfen. | | πολύ
+ακόμα | akóma | hâlâ, henüz, daha | zf. | Ακόμα δουλεύω. | Hâlâ çalışıyorum. | |
+ήδη | ídi | zaten, çoktan | zf. | Έχω ήδη φάει. | Zaten yemek yedim. | |
+μόνο | móno | sadece | zf. | Θέλω μόνο νερό. | Sadece su istiyorum. | |
+επίσης | epísis | ayrıca | zf. | Θέλω επίσης ένα γλυκό. | Ayrıca bir tatlı istiyorum. | |
+μαζί | mazí | birlikte | zf. | Τρώμε μαζί. | Birlikte yiyoruz. | |
+μόνος | mónos | yalnız, tek başına | s. | Ζω μόνος. | Yalnız yaşıyorum. | |
+συχνά | sihná | sık sık | zf. | Πηγαίνω συχνά στη θάλασσα. | Sık sık denize gidiyorum. | | σπάνια
+σπάνια | spánia | nadiren | zf. | Τρώω σπάνια γλυκά. | Nadiren tatlı yerim. | | συχνά
+μερικές φορές | merikés forés | bazen | zf. | Μερικές φορές μαγειρεύω. | Bazen yemek yaparım. | |
+νωρίς | norís | erken | zf. | Φεύγω νωρίς από τη δουλειά. | İşten erken çıkıyorum. | | αργά
+αργά | argá | geç, yavaşça | zf. | Γυρίζω αργά το βράδυ. | Akşam geç dönüyorum. | | νωρίς
+αμέσως | amésos | hemen | zf. | Έλα αμέσως εδώ! | Hemen buraya gel! | |
+σιγά | sigá | yavaşça, sessizce | zf. | Μίλα σιγά, το μωρό κοιμάται. | Yavaş konuş, bebek uyuyor. | |
+## Ülkeler ve Diller
+η Ελλάδα | i eláda | Yunanistan | i. | Η Ελλάδα έχει πολλά νησιά. | Yunanistan'ın çok adası var. | |
+η Τουρκία | i turkía | Türkiye | i. | Η Τουρκία είναι γείτονας της Ελλάδας. | Türkiye, Yunanistan'ın komşusu. | |
+η Κύπρος | i kípros | Kıbrıs | i. | Η Κύπρος είναι μεγάλο νησί. | Kıbrıs büyük bir ada. | |
+η Γερμανία | i yermanía | Almanya | i. | Η Γερμανία είναι στην Ευρώπη. | Almanya Avrupa'da. | |
+η Αγγλία | i anglía | İngiltere | i. | Η Αγγλία έχει πολλή βροχή. | İngiltere'de çok yağmur yağar. | |
+η Γαλλία | i galía | Fransa | i. | Η Γαλλία φημίζεται για το κρασί. | Fransa şarabıyla ünlü. | |
+η Ιταλία | i italía | İtalya | i. | Η Ιταλία έχει νόστιμη πίτσα. | İtalya'nın lezzetli pizzası var. | |
+η Ευρώπη | i evrópi | Avrupa | i. | Η Ευρώπη έχει πολλές χώρες. | Avrupa'da çok ülke var. | |
+η χώρα | i hóra | ülke | i. | Η χώρα μου είναι όμορφη. | Ülkem güzel. | |
+ο Έλληνας | o élinas | Yunanlı (erkek) | i. | Ο Έλληνας πίνει φραπέ. | Yunanlı frape içiyor. | |
+ο Τούρκος | o túrkos | Türk (erkek) | i. | Ο Τούρκος μιλάει ελληνικά. | Türk, Yunanca konuşuyor. | |
+τα ελληνικά | ta eliniká | Yunanca | i. | Τα ελληνικά είναι ωραία γλώσσα. | Yunanca güzel bir dil. | |
+τα τουρκικά | ta turkiká | Türkçe | i. | Τα τουρκικά είναι η μητρική μου γλώσσα. | Türkçe ana dilim. | |
+τα αγγλικά | ta angliká | İngilizce | i. | Τα αγγλικά είναι χρήσιμα. | İngilizce faydalıdır. | |
+ξένος | ksénos | yabancı | s. | Είμαι ξένος εδώ. | Burada yabancıyım. | |
+## Vücut 2
+το σώμα | to sóma | vücut | i. | Το σώμα χρειάζεται νερό. | Vücudun suya ihtiyacı var. | |
+το πρόσωπο | to prósopo | yüz | i. | Το πρόσωπο του μωρού είναι γλυκό. | Bebeğin yüzü tatlı. | |
+η μύτη | i míti | burun | i. | Η μύτη μου είναι κόκκινη από το κρύο. | Burnum soğuktan kızardı. | |
+το αυτί | to aftí | kulak | i. | Το αυτί μου πονάει. | Kulağım ağrıyor. | |
+τα μαλλιά | ta maliá | saç | i. | Τα μαλλιά της είναι μακριά. | Saçları uzun. | |
+ο λαιμός | o lemós | boyun, boğaz | i. | Ο λαιμός μου πονάει. | Boğazım ağrıyor. | |
+η πλάτη | i pláti | sırt | i. | Η πλάτη μου πονάει από τη δουλειά. | İşten sırtım ağrıyor. | |
+η κοιλιά | i kiliá | karın | i. | Η κοιλιά μου είναι γεμάτη. | Karnım tok. | |
+το δάχτυλο | to dáhtilo | parmak | i. | Το δάχτυλο είναι πρησμένο. | Parmak şişmiş. | |
+ο ώμος | o ómos | omuz | i. | Ο ώμος του είναι χτυπημένος. | Omzu yaralı. | |
+το γόνατο | to gónato | diz | i. | Το γόνατο πονάει όταν τρέχω. | Koşunca dizim ağrıyor. | |
+το δέρμα | to dérma | deri, cilt | i. | Το δέρμα της είναι απαλό. | Cildi yumuşak. | |
+το αίμα | to éma | kan | i. | Το αίμα είναι κόκκινο. | Kan kırmızıdır. | |
+το χείλι | to híli | dudak | i. | Το χείλι μου είναι ξερό. | Dudağım kuru. | |
+ο αγκώνας | o angónas | dirsek | i. | Ο αγκώνας μου χτύπησε στην πόρτα. | Dirseğim kapıya çarptı. | |
+## Günlük Rutin
+πλένομαι | plénome | yıkanmak | f. | Πλένομαι με κρύο νερό. | Soğuk suyla yıkanıyorum. | |
+χτενίζομαι | htenízome | taranmak | f. | Χτενίζομαι μπροστά στον καθρέφτη. | Aynanın önünde taranıyorum. | |
+ξυρίζομαι | ksirízome | tıraş olmak | f. | Ξυρίζομαι κάθε πρωί. | Her sabah tıraş oluyorum. | |
+το ντους | to dus | duş | i. | Το ντους είναι ζεστό. | Duş sıcak. | |
+κάνω μπάνιο | káno bánio | banyo yapmak, denize girmek | f. | Κάνω μπάνιο στη θάλασσα. | Denize giriyorum. | |
+βουρτσίζω | vurtsízo | fırçalamak | f. | Βουρτσίζω τα δόντια μου. | Dişlerimi fırçalıyorum. | |
+το μεσημεριανό | to mesimerianó | öğle yemeği | i. | Το μεσημεριανό είναι στις δύο. | Öğle yemeği saat ikide. | |
+το βραδινό | to vradinó | akşam yemeği | i. | Το βραδινό είναι έτοιμο. | Akşam yemeği hazır. | |
+ξεκουράζομαι | ksekurázome | dinlenmek | f. | Ξεκουράζομαι μετά τη δουλειά. | İşten sonra dinleniyorum. | |
+βιάζομαι | viázome | acele etmek | f. | Βιάζομαι γιατί αργώ. | Geciktiğim için acele ediyorum. | |
+αργώ | argó | gecikmek | f. | Αργώ πάντα στο μάθημα. | Derse hep geç kalıyorum. | |
+το Σαββατοκύριακο | to savatokíriako | hafta sonu | i. | Το Σαββατοκύριακο πάμε εκδρομή. | Hafta sonu geziye gidiyoruz. | |
+το ξυπνητήρι | to ksipnitíri | çalar saat | i. | Το ξυπνητήρι χτυπάει στις επτά. | Çalar saat yedide çalıyor. | |
+συνήθως | siníthos | genellikle | zf. | Συνήθως πίνω τσάι. | Genellikle çay içerim. | |
+κάθε | káthe | her | s. | Κάθε μέρα διαβάζω. | Her gün okuyorum. | |
+## Kişiler
+ο άνθρωπος | o ánthropos | insan | i. | Ο άνθρωπος χρειάζεται φίλους. | İnsanın arkadaşa ihtiyacı var. | |
+ο κύριος | o kírios | bay, beyefendi | i. | Ο κύριος Παπαδόπουλος είναι εδώ. | Bay Papadopulos burada. | |
+η κυρία | i kiría | bayan, hanımefendi | i. | Η κυρία μιλάει στο τηλέφωνο. | Hanımefendi telefonda konuşuyor. | |
+το κορίτσι | to korítsi | kız | i. | Το κορίτσι παίζει με την κούκλα. | Kız bebekle oynuyor. | |
+το αγόρι | to agóri | oğlan, erkek çocuk | i. | Το αγόρι τρέχει στην αυλή. | Oğlan avluda koşuyor. | |
+το μωρό | to moró | bebek | i. | Το μωρό κλαίει. | Bebek ağlıyor. | |
+ο γείτονας | o yítonas | komşu | i. | Ο γείτονας έχει σκύλο. | Komşunun köpeği var. | |
+ο επισκέπτης | o episképtis | ziyaretçi, misafir | i. | Ο επισκέπτης περιμένει στο σαλόνι. | Misafir salonda bekliyor. | |
+ο τουρίστας | o turístas | turist | i. | Ο τουρίστας βγάζει φωτογραφίες. | Turist fotoğraf çekiyor. | |
+το όνομα | to ónoma | isim, ad | i. | Το όνομα του σκύλου είναι Μαξ. | Köpeğin adı Maks. | |
+το επώνυμο | to epónimo | soyadı | i. | Το επώνυμο της Μαρίας είναι Νικολάου. | Maria'nın soyadı Nikolau. | |
+η ηλικία | i ilikía | yaş | i. | Η ηλικία δεν έχει σημασία. | Yaşın önemi yok. | |
+ο συνάδελφος | o sinádelfos | iş arkadaşı | i. | Ο συνάδελφος έρχεται αύριο. | İş arkadaşı yarın geliyor. | |
+ο κόσμος | o kózmos | dünya, insanlar | i. | Ο κόσμος είναι μικρός. | Dünya küçük. | |
+ο καλεσμένος | o kalezménos | davetli | i. | Ο καλεσμένος φέρνει λουλούδια. | Davetli çiçek getiriyor. | |
+## Yiyecek 2
+το ρύζι | to rízi | pirinç | i. | Το ρύζι βράζει. | Pirinç kaynıyor. | |
+τα μακαρόνια | ta makarónia | makarna | i. | Τα μακαρόνια είναι έτοιμα. | Makarna hazır. | |
+το κοτόπουλο | to kotópulo | tavuk eti | i. | Το κοτόπουλο είναι ψητό. | Tavuk fırında pişmiş. | |
+η μπριζόλα | i brizóla | pirzola, biftek | i. | Η μπριζόλα είναι ζουμερή. | Pirzola sulu. | |
+το γιαούρτι | to yaúrti | yoğurt | i. | Το γιαούρτι με μέλι είναι νόστιμο. | Ballı yoğurt lezzetli. | |
+το μέλι | to méli | bal | i. | Το μέλι είναι από το βουνό. | Bal dağdan. | |
+το βούτυρο | to vútiro | tereyağı | i. | Το βούτυρο είναι στο ψυγείο. | Tereyağı buzdolabında. | |
+η μαρμελάδα | i marmeláda | reçel | i. | Η μαρμελάδα είναι από βερίκοκο. | Reçel kayısıdan. | |
+το γλυκό | to glikó | tatlı | i. | Το γλυκό είναι πολύ νόστιμο. | Tatlı çok lezzetli. | |
+η πίτα | i píta | börek, pide | i. | Η πίτα έχει σπανάκι. | Börekte ıspanak var. | |
+το σουβλάκι | to suvláki | şiş, suvlaki | i. | Το σουβλάκι είναι φτηνό. | Suvlaki ucuz. | |
+τα φασόλια | ta fasólia | fasulye | i. | Τα φασόλια είναι υγιεινά. | Fasulye sağlıklı. | |
+το πιπέρι | to pipéri | karabiber | i. | Το πιπέρι είναι καυτερό. | Karabiber acı. | |
+το παγωτό | to pagotó | dondurma | i. | Το παγωτό λιώνει στον ήλιο. | Dondurma güneşte eriyor. | |
+το κέικ | to kéik | kek | i. | Το κέικ είναι στον φούρνο. | Kek fırında. | |
+## İçecekler ve Kafe
+ο χυμός | o himós | meyve suyu | i. | Ο χυμός πορτοκάλι είναι φρέσκος. | Portakal suyu taze. | |
+η μπίρα | i bíra | bira | i. | Η μπίρα είναι παγωμένη. | Bira buz gibi. | |
+το ούζο | to úzo | uzo | i. | Το ούζο πίνεται με μεζέ. | Uzo mezeyle içilir. | |
+η λεμονάδα | i lemonáda | limonata | i. | Η λεμονάδα είναι δροσιστική. | Limonata serinletici. | |
+το καφενείο | to kafenío | kahvehane | i. | Το καφενείο είναι στην πλατεία. | Kahvehane meydanda. | |
+η καφετέρια | i kafetéria | kafe | i. | Η καφετέρια έχει ωραία μουσική. | Kafede güzel müzik var. | |
+ο μεζές | o mezés | meze | i. | Ο μεζές έρχεται με το ούζο. | Meze uzoyla geliyor. | |
+ο κατάλογος | o katálogos | menü, liste | i. | Ο κατάλογος έχει πολλά πιάτα. | Menüde çok yemek var. | |
+η παραγγελία | i parangelía | sipariş | i. | Η παραγγελία έρχεται σε λίγο. | Sipariş birazdan geliyor. | |
+το μπουκάλι | to bukáli | şişe | i. | Το μπουκάλι είναι άδειο. | Şişe boş. | |
+ο πάγος | o págos | buz | i. | Ο πάγος λιώνει γρήγορα. | Buz hızlı eriyor. | |
+το φιλοδώρημα | to filodórima | bahşiş | i. | Το φιλοδώρημα είναι για τον σερβιτόρο. | Bahşiş garson için. | |
+διψάω | dipsáo | susamak | f. | Διψάω πολύ. | Çok susadım. | |
+παραγγέλνω | parangélno | sipariş vermek | f. | Παραγγέλνω μια πίτσα. | Bir pizza sipariş ediyorum. | |
+δροσερός | droserós | serin | s. | Ο αέρας το βράδυ είναι δροσερός. | Akşam hava serin. | |
+## Mekânlar
+το πάρκο | to párko | park | i. | Το πάρκο έχει πολλά δέντρα. | Parkta çok ağaç var. | |
+το μουσείο | to musío | müze | i. | Το μουσείο είναι κλειστό τη Δευτέρα. | Müze pazartesi kapalı. | |
+το θέατρο | to théatro | tiyatro | i. | Το θέατρο είναι αρχαίο. | Tiyatro antik. | |
+η βιβλιοθήκη | i vivliothíki | kütüphane | i. | Η βιβλιοθήκη είναι ήσυχη. | Kütüphane sessiz. | |
+το σούπερ μάρκετ | to súper márket | süpermarket | i. | Το σούπερ μάρκετ είναι ανοιχτό. | Süpermarket açık. | |
+το ταχυδρομείο | to tahidromío | postane | i. | Το ταχυδρομείο είναι δίπλα στην τράπεζα. | Postane bankanın yanında. | |
+το περίπτερο | to períptero | büfe | i. | Το περίπτερο πουλάει εφημερίδες. | Büfe gazete satıyor. | |
+το χωριό | to horió | köy | i. | Το χωριό είναι στο βουνό. | Köy dağda. | | η πόλη
+η γειτονιά | i yitoniá | mahalle | i. | Η γειτονιά μας είναι ήσυχη. | Mahallemiz sessiz. | |
+η γωνία | i gonía | köşe | i. | Η γωνία του δρόμου έχει φούρνο. | Sokağın köşesinde fırın var. | |
+η γέφυρα | i yéfira | köprü | i. | Η γέφυρα ενώνει δύο πόλεις. | Köprü iki şehri birleştiriyor. | |
+το λιμάνι | to limáni | liman | i. | Το λιμάνι έχει πολλά πλοία. | Limanda çok gemi var. | |
+το γήπεδο | to yípedo | stadyum, saha | i. | Το γήπεδο είναι γεμάτο. | Stadyum dolu. | |
+η ταβέρνα | i tavérna | taverna | i. | Η ταβέρνα σερβίρει φρέσκο ψάρι. | Taverna taze balık sunuyor. | |
+η αυλή | i avlí | avlu | i. | Η αυλή έχει μια λεμονιά. | Avluda bir limon ağacı var. | |
+## Sık Kullanılan İsimler
+το πράγμα | to prágma | şey | i. | Το πράγμα αυτό είναι χρήσιμο. | Bu şey işe yarar. | |
+η φορά | i forá | kez, sefer | i. | Αυτή η φορά είναι η τελευταία. | Bu sefer son sefer. | |
+το πρόβλημα | to próvlima | sorun | i. | Το πρόβλημα είναι σοβαρό. | Sorun ciddi. | |
+η ιδέα | i idéa | fikir | i. | Η ιδέα σου είναι καλή. | Fikrin iyi. | |
+η αλήθεια | i alíthia | gerçek, doğruluk | i. | Η αλήθεια είναι απλή. | Gerçek basittir. | | το ψέμα
+το ψέμα | to pséma | yalan | i. | Το ψέμα έχει κοντά ποδάρια. | Yalanın ayakları kısadır. | | η αλήθεια
+η ζωή | i zoí | hayat | i. | Η ζωή είναι ωραία. | Hayat güzel. | |
+ο τρόπος | o trópos | yol, yöntem, tarz | i. | Ο τρόπος του είναι απλός. | Onun yöntemi basit. | |
+το μέρος | to méros | yer, kısım | i. | Το μέρος είναι υπέροχο. | Yer harika. | |
+η αρχή | i arhí | başlangıç | i. | Η αρχή είναι πάντα δύσκολη. | Başlangıç hep zordur. | | το τέλος
+το τέλος | to télos | son | i. | Το τέλος της ταινίας είναι λυπητερό. | Filmin sonu hüzünlü. | | η αρχή
+το μήνυμα | to mínima | mesaj | i. | Το μήνυμα είναι από τη Μαρία. | Mesaj Maria'dan. | |
+η φωτογραφία | i fotografía | fotoğraf | i. | Η φωτογραφία είναι από το νησί. | Fotoğraf adadan. | |
+το χρώμα | to hróma | renk | i. | Το χρώμα του ουρανού είναι μπλε. | Gökyüzünün rengi mavi. | |
+το κομμάτι | to komáti | parça | i. | Το κομμάτι κέικ είναι για σένα. | Kek dilimi senin için. | |
+## Edatlar ve Bağlaçlar
+σε | se | -de, -e | ed. | Μένω σε ένα μικρό σπίτι. | Küçük bir evde oturuyorum. | |
+από | apó | -den, -dan | ed. | Το τρένο έρχεται από τη Λάρισα. | Tren Larisa'dan geliyor. | |
+μέχρι | méhri | -e kadar | ed. | Δουλεύω μέχρι τις πέντε. | Beşe kadar çalışıyorum. | |
+κατά | katá | sırasında, -e göre | ed. | Κατά τη διάρκεια του μαθήματος μιλάμε ελληνικά. | Ders sırasında Yunanca konuşuyoruz. | |
+προς | pros | -e doğru | ed. | Το πλοίο πάει προς την Κρήτη. | Gemi Girit'e doğru gidiyor. | |
+όπως | ópos | gibi, -diği gibi | bağ. | Κάνε όπως θέλεις. | İstediğin gibi yap. | |
+σαν | san | gibi | ed. | Τρέχει σαν τον άνεμο. | Rüzgâr gibi koşuyor. | |
+όταν | ótan | -dığında, -ınca | bağ. | Όταν βρέχει, μένω σπίτι. | Yağmur yağınca evde kalıyorum. | |
+ότι | óti | ki, -diğini | bağ. | Ξέρω ότι έχεις δίκιο. | Haklı olduğunu biliyorum. | |
+που | pu | ki, -en (ilgi) | bağ. | Ο φίλος που μένει στην Αθήνα έρχεται. | Atina'da oturan arkadaş geliyor. | |
+ούτε | úte | ne-ne, bile | bağ. | Δεν θέλω ούτε καφέ ούτε τσάι. | Ne kahve ne çay istiyorum. | |
+λοιπόν | lipón | peki, öyleyse | zf. | Λοιπόν, πάμε; | Peki, gidelim mi? | |
+ίσως | ísos | belki | zf. | Ίσως έρθω αύριο. | Belki yarın gelirim. | |
+βέβαια | vévea | elbette | zf. | Βέβαια, σε βοηθάω. | Elbette sana yardım ederim. | |
+μάλλον | málon | herhalde, muhtemelen | zf. | Μάλλον θα βρέξει. | Herhalde yağmur yağacak. | |
+## Hava ve Mevsimler
+το φθινόπωρο | to fthinóporo | sonbahar | i. | Το φθινόπωρο πέφτουν τα φύλλα. | Sonbaharda yapraklar düşer. | | η άνοιξη
+βρέχει | vréhi | yağmur yağıyor | f. | Σήμερα βρέχει πολύ. | Bugün çok yağmur yağıyor. | |
+χιονίζει | hionízi | kar yağıyor | f. | Στο βουνό χιονίζει. | Dağda kar yağıyor. | |
+η ομπρέλα | i ombréla | şemsiye | i. | Η ομπρέλα είναι στην πόρτα. | Şemsiye kapıda. | |
+το σύννεφο | to sínefo | bulut | i. | Το σύννεφο κρύβει τον ήλιο. | Bulut güneşi saklıyor. | |
+η ζέστη | i zésti | sıcak (hava) | i. | Η ζέστη είναι αφόρητη. | Sıcak dayanılmaz. | | το κρύο
+το κρύο | to krío | soğuk | i. | Το κρύο είναι τσουχτερό. | Soğuk insanın içine işliyor. | | η ζέστη
+η θερμοκρασία | i thermokrasía | sıcaklık (derece) | i. | Η θερμοκρασία ανεβαίνει. | Sıcaklık yükseliyor. | |
+ο βαθμός | o vathmós | derece, not | i. | Ο βαθμός μου στο τεστ είναι καλός. | Testteki notum iyi. | |
+η καταιγίδα | i kateyída | fırtına | i. | Η καταιγίδα έρχεται. | Fırtına geliyor. | |
+ο κεραυνός | o keravnós | yıldırım | i. | Ο κεραυνός χτύπησε το δέντρο. | Yıldırım ağaca düştü. | |
+η ομίχλη | i omíhli | sis | i. | Η ομίχλη είναι πυκνή. | Sis yoğun. | |
+η εποχή | i epohí | mevsim, dönem | i. | Η εποχή των βροχών αρχίζει. | Yağmur mevsimi başlıyor. | |
+ηλιόλουστος | iliólustos | güneşli | s. | Ο καιρός είναι ηλιόλουστος. | Hava güneşli. | |
+συννεφιασμένος | sinefiazménos | bulutlu | s. | Ο ουρανός είναι συννεφιασμένος. | Gökyüzü bulutlu. | |
