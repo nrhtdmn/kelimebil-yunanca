@@ -70,6 +70,7 @@ Uygulama kelimeleri ilk açılışta `kelimeler.json` dosyasından yükler. Sonr
 ## Profiller, kayıt ve tema
 - **Sunucu yok.** Bütün veriler yalnız bu cihazda, tarayıcının IndexedDB deposunda (`kelimebil_gr`) durur. Tarayıcı verisini silersen ilerleme de gider; ara sıra Ayarlar → Veri → **Dışa aktar** ile JSON yedeği al.
 - **Profiller.** Sağ üstteki profil düğmesinden yeni profil eklenir, ad ve simge değiştirilir, silinir. Her profilin kelimeleri, desteleri, gramer ilerlemesi ve istatistikleri ayrıdır. Birden fazla profil varsa uygulama açılışta "Kim çalışıyor?" diye sorar. İlk profil eski kayıt anahtarını (`gr_kelime_v1`) kullanır; önceki sürümün localStorage verisi ilk açılışta otomatik taşınır.
+- **Uygulamayı yükle.** Ayarlar'ın en üstündeki **Yükle** düğmesi, tarayıcı destekliyorsa (Chrome, Edge, Android) yükleme penceresini açar; desteklemiyorsa (iPhone Safari, Mac Safari) adım adım ne yapılacağını gösterir. `sw.js` uygulamanın internetsiz de açılmasını sağlar. Yükleme yalnız web adresinden (https veya localhost) açıldığında çalışır, dosyaya çift tıklayınca çalışmaz.
 - **Tema.** Üstteki 🌙/☀️ düğmesi koyu ve açık tema arasında geçer. Ayarlar → Görünüm'de "Cihaza göre" de seçilebilir.
 
 ## Excel / CSV'den kelime yükleme

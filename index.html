@@ -534,6 +534,14 @@ body[data-phase="L"]{--ph:#f29b5c;}
 .imp-opt.danger b{color:var(--red);}
 .imp-errs{font-size:13px;color:var(--red);margin-bottom:10px;line-height:1.5;}
 
+/* YÜKLEME (PWA) + İMZA */
+.inst-help{display:none;font-size:14px;line-height:1.6;color:var(--text2);background:var(--surface2);border-radius:12px;padding:12px 14px;margin:4px 0 8px;}
+.inst-help.show{display:block;}
+.inst-help b{color:var(--text);}
+.credit{text-align:center;font-size:13px;color:var(--text3);padding:28px 12px calc(20px + env(safe-area-inset-bottom));}
+.credit a{color:var(--accent);font-weight:600;text-decoration:none;border-bottom:1px solid transparent;}
+.credit a:hover,.credit a:focus-visible{border-bottom-color:var(--accent);}
+
 /* AÇIK TEMA */
 html[data-theme="light"]{
   --bg:#f6f3ec;--surface:#ffffff;--surface2:#ece7dc;
@@ -923,6 +931,10 @@ html[data-theme="light"] .mb-count,html[data-theme="light"] #st-leech{color:#b45
 <!-- SETTINGS TAB -->
 <div id="tab-settings" class="view">
   <div class="sv">
+    <div class="ss"><div class="sl">Uygulama</div>
+      <div class="sr"><div class="sr-t">Uygulamayı yükle<div class="sr-v" id="inst-info">Ana ekrandan / masaüstünden tek dokunuşla açılır, internetsiz çalışır</div></div><button class="btn-save sm" id="inst-btn" onclick="installApp()">Yükle</button></div>
+      <div class="inst-help" id="inst-help"></div>
+    </div>
     <div class="ss"><div class="sl">Deste Ayarları</div>
       <div class="sr"><div><div class="sr-t">Deste başına kelime</div><div class="sr-s">Varsayılan: 15</div></div><input type="number" class="ni" id="set-ds" value="15" min="5" max="50" onchange="saveSetting('deckSize',this.value)"></div>
       <div class="sr"><div><div class="sr-t">Bulanık eşleşme (0-3)</div><div class="sr-s">Yazım hatası toleransı</div></div><input type="number" class="ni" id="set-fz" value="1" min="0" max="3" onchange="saveSetting('fuzzy',this.value)"></div>
@@ -959,6 +971,7 @@ html[data-theme="light"] .mb-count,html[data-theme="light"] #st-leech{color:#b45
     </div>
     <div class="sv-note">Sunucu yok: bütün veriler yalnız bu cihazda, tarayıcının içinde (IndexedDB) saklanır. Tarayıcı verisini silersen ilerleme de silinir; ara sıra Dışa aktar → JSON ile yedek al.</div>
   </div>
+  <footer class="credit"><a href="https://www.instagram.com/nurhatduman/" target="_blank" rel="noopener noreferrer">Nurhat DUMAN</a> tarafından geliştirilmiştir</footer>
 </div>
 
 <div class="notif" id="notif"></div>
@@ -2313,7 +2326,7 @@ function switchTab(tab,el){
   if(tab==='list')renderList();
   if(tab==='stats')renderStats();
   if(tab==='grammar')grOpen();
-  if(tab==='settings')refreshUndo();
+  if(tab==='settings'){refreshUndo();refreshInstall();}
 }
 
 // ── GRAMER ────────────────────────────────────────────────
@@ -2496,6 +2509,36 @@ async function applyListUpdate(ask){
     persist();renderList();updateHeader();startSession();
     notify(`${r.added} kelime eklendi · ${r.kept} kelimenin ilerlemesi korundu`);
   }catch(e){console.error('Liste güncellenemedi:',e);notify('Liste güncellenemedi');}
+}
+
+// ── UYGULAMAYI YÜKLE (PWA) ────────────────────────────────
+let INSTALL_EVT=null;
+const isStandalone=()=>matchMedia('(display-mode: standalone)').matches||navigator.standalone===true;
+if('serviceWorker' in navigator&&/^https?:$/.test(location.protocol))navigator.serviceWorker.register('sw.js').catch(e=>console.warn('SW:',e));
+window.addEventListener('beforeinstallprompt',e=>{e.preventDefault();INSTALL_EVT=e;refreshInstall();});
+window.addEventListener('appinstalled',()=>{INSTALL_EVT=null;refreshInstall();notify('Uygulama yüklendi 🎉');});
+function refreshInstall(){
+  const b=document.getElementById('inst-btn'),i=document.getElementById('inst-info');if(!b)return;
+  if(isStandalone()){b.style.display='none';i.textContent='✓ Uygulama olarak açık';return;}
+  b.style.display='';
+}
+async function installApp(){
+  const h=document.getElementById('inst-help');
+  if(INSTALL_EVT){
+    INSTALL_EVT.prompt();
+    const r=await INSTALL_EVT.userChoice.catch(()=>({}));
+    INSTALL_EVT=null;if(r.outcome==='accepted')h.classList.remove('show');
+    refreshInstall();return;
+  }
+  const ua=navigator.userAgent,ios=/iPhone|iPad|iPod/.test(ua)||(ua.includes('Macintosh')&&navigator.maxTouchPoints>1);
+  let msg;
+  if(location.protocol==='file:')msg='Dosya doğrudan açıldığı için yüklenemiyor. Uygulamayı bir web adresinden (ör. GitHub Pages) aç, sonra tekrar dene.';
+  else if(ios)msg='<b>iPhone / iPad:</b> Safari\'de alttaki <b>Paylaş</b> düğmesine (kare ve yukarı ok) dokun → <b>Ana Ekrana Ekle</b> → <b>Ekle</b>.';
+  else if(/Android/.test(ua))msg='<b>Android:</b> Chrome\'da sağ üstteki <b>⋮</b> menüsü → <b>Uygulamayı yükle</b> ya da <b>Ana ekrana ekle</b>.';
+  else if(/Firefox/.test(ua))msg='Firefox masaüstünde uygulama yüklemeyi desteklemiyor. Chrome veya Edge ile açıp tekrar dene.';
+  else if(/Safari/.test(ua)&&!/Chrome|Edg/.test(ua))msg='<b>Mac Safari:</b> menüden <b>Dosya → Dock\'a Ekle</b>.';
+  else msg='<b>Bilgisayar (Chrome / Edge):</b> adres çubuğunun sağındaki <b>yükle simgesine</b> (⊕ veya monitör) tıkla. Görünmüyorsa <b>⋮</b> menüsü → <b>Yayınla, kaydet ve paylaş → Sayfayı uygulama olarak yükle</b> (Edge: <b>Uygulamalar → Bu siteyi uygulama olarak yükle</b>).';
+  h.innerHTML=msg;h.classList.add('show');
 }
 
 // ── EXCEL / CSV (kütüphanesiz: .xlsx bir zip dosyasıdır) ──────
