@@ -19,6 +19,7 @@ Bir deste bitince kelimeleri aralıklı tekrar programına alınır: 1 → 2 →
 - Kısa açıklama ve çekim tabloları
 - Sesli dinlenebilen örnek cümleler (okunuş + Türkçe)
 - 💡 ipucu ve ⚠️ sık yapılan hata kutuları
+- Yayınlandıysa 🎬 video dersi. Liste `https://www.yunancaokulu.com/video-dersler/youtube.json` dosyasından okunur; yeni video için bu depoda değişiklik gerekmez.
 - 2–4 soruluk mini test
 
 Testte en az %60 doğru yapınca konu tamamlanmış sayılır. "Devam et" düğmesi ilk bitmemiş konuyu açar ve arama kutusu bütün konu içeriğinde arar. Gramer ilerlemesi de kelime ilerlemesiyle birlikte, her profil için ayrı kaydedilir.
